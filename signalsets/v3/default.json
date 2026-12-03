@@ -3707,7 +3707,8 @@
   ]},
 { "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1892"}, "freq": 1,
   "signals": [
-    {"id": "PEUGEOT_KNOCK_V_CYL_2", "path": "Battery", "fmt": { "len": 16, "max": 327675, "mul": 5, "unit": "millivolts" }, "name": "Knock voltage, cylinder 2"}
+    {"id": "PEUGEOT_KNOCK_V_CYL_2_RAW", "path": "Battery", "fmt": { "len": 16, "max": 65535,            "unit": "scalar"     }, "name": "Knock voltage, cylinder 2, raw"},
+    {"id": "PEUGEOT_KNOCK_V_CYL_2",     "path": "Battery", "fmt": { "len": 16, "max": 327675, "mul": 5, "unit": "millivolts" }, "name": "Knock voltage, cylinder 2"}
   ]},
 { "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1893"}, "freq": 1,
   "signals": [
@@ -3801,7 +3802,8 @@
   ]},
 { "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "192B"}, "freq": 1,
   "signals": [
-    {"id": "PEUGEOT_CRUISE_CTRL_TGT", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "kilometersPerHour" }, "name": "Cruise control, target"}
+    {"id": "PEUGEOT_CRUISE_CTRL_TGT_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar"            }, "name": "Cruise control, target, raw"},
+    {"id": "PEUGEOT_CRUISE_CTRL_TGT",     "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "kilometersPerHour" }, "name": "Cruise control, target"}
   ]},
 { "hdr": "DA10", "rax": "10", "din": "03", "dbg": true, "cmd": {"22": "192D"}, "freq": 1,
   "signals": [
@@ -3845,7 +3847,8 @@
   ]},
 { "hdr": "DA10", "rax": "10", "din": "03", "dbg": true, "cmd": {"22": "1955"}, "freq": 30,
   "signals": [
-    {"id": "PEUGEOT_BATT_V_ECU", "path": "Battery", "fmt": { "len": 16, "max": 20, "div": 2000, "unit": "volts" }, "name": "Battery voltage"}
+    {"id": "PEUGEOT_BATT_V_ECU",     "path": "Battery", "fmt": { "len": 16, "max": 20,    "div": 2000, "unit": "volts"  }, "name": "Battery voltage"},
+    {"id": "PEUGEOT_BATT_V_ECU_RAW", "path": "Battery", "fmt": { "len": 16, "max": 65535,              "unit": "scalar" }, "name": "Battery voltage, raw"}
   ]},
 { "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1959"}, "freq": 1,
   "signals": [
