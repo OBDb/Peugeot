@@ -267,7 +267,7 @@
   ]},
 { "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D462"}, "freq": 0.25,
   "signals": [
-    {"id": "PEUGEOT_CRANK_SPD", "path": "Movement", "fmt": { "len": 16, "max": 32767, "div": 2, "unit": "rpm" }, "name": "Crankshaft speed"}
+    {"id": "PEUGEOT_CRANK_SPD", "path": "Movement", "fmt": { "len": 16, "max": 32767, "div": 2, "unit": "rpm" }, "name": "Crankshaft speed", "suggestedMetric": "engineSpeed"}
   ]},
 { "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D463"}, "freq": 0.25,
   "signals": [
@@ -1180,7 +1180,7 @@
   ]},
 { "hdr": "6A9", "rax": "689", "fcm1": true, "dbg": true, "cmd": {"22": "D555"}, "freq": 5,
   "signals": [
-    {"id": "PEUGEOT_ECT_6A9", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine coolant temperature"}
+    {"id": "PEUGEOT_ECT_6A9", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine coolant temperature", "suggestedMetric": "engineCoolantTemperature"}
   ]},
 { "hdr": "6A9", "rax": "689", "fcm1": true, "dbg": true, "cmd": {"22": "D604"}, "freq": 0.25,
   "signals": [
@@ -1818,7 +1818,7 @@
   ]},
 { "hdr": "6B4", "rax": "694", "fcm1": true, "dbg": true, "cmd": {"22": "D804"}, "freq": 1,
   "signals": [
-    {"id": "PEUGEOT_HV_BUS_V", "path": "Battery", "fmt": { "len": 16, "max": 500, "div": 10, "unit": "volts" }, "name": "High voltage bus voltage", "description": "Measured downstream of the main contactors. Reads 0 V when they are open, while 308_HV_BATT_V keeps reporting the pack's own terminal voltage."}
+    {"id": "PEUGEOT_HV_BUS_V", "path": "Battery", "fmt": { "len": 16, "max": 500, "div": 10, "unit": "volts" }, "name": "High voltage bus voltage", "description": "Measured downstream of the main contactors. Reads 0 V when they are open, while 308_HV_BATT_V keeps reporting the pack's own terminal voltage. Layout and readings from the 308."}
   ]},
 { "hdr": "6B4", "rax": "694", "fcm1": true, "dbg": true, "cmd": {"22": "D810"}, "freq": 1,
   "signals": [
@@ -1826,7 +1826,7 @@
   ]},
 { "hdr": "6B4", "rax": "694", "fcm1": true, "dbg": true, "cmd": {"22": "D815"}, "freq": 1,
   "signals": [
-    {"id": "PEUGEOT_HVBAT_VOLT", "path": "Battery", "fmt": { "len": 16, "max": 4095, "div": 16, "unit": "volts" }, "name": "High voltage battery voltage"},
+    {"id": "PEUGEOT_HVBAT_VOLT", "path": "Battery", "fmt": { "len": 16, "max": 4095, "div": 16, "unit": "volts" }, "name": "High voltage battery voltage", "suggestedMetric": "tractionBatteryVoltage"},
     {"id": "PEUGEOT_HV_BATT_V",  "path": "Battery", "fmt": { "len": 16, "max": 500,  "div": 10, "unit": "volts" }, "name": "Traction battery voltage",     "suggestedMetric": "tractionBatteryVoltage"}
   ]},
 { "hdr": "6B4", "rax": "694", "fcm1": true, "dbg": true, "cmd": {"22": "D816"}, "freq": 1,
@@ -1851,7 +1851,7 @@
   ]},
 { "hdr": "6B4", "rax": "694", "fcm1": true, "dbg": true, "cmd": {"22": "D863"}, "freq": 5,
   "signals": [
-    {"id": "PEUGEOT_HV_BATT_SOC", "path": "Battery", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Traction battery state of charge", "suggestedMetric": "stateOfCharge"}
+    {"id": "PEUGEOT_HV_BATT_SOC", "path": "Battery", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Traction battery state of charge"}
   ]},
 { "hdr": "6B4", "rax": "694", "fcm1": true, "dbg": true, "cmd": {"22": "D865"}, "freq": 1,
   "signals": [
@@ -1966,7 +1966,7 @@
     {"id": "PEUGEOT_TP_FL_V2",  "path": "Tires", "fmt": {"bix": 8,  "len": 8,  "max": 63.75,                            "div": 4,                                 "unit": "psi"        }, "name": "Front left tire pressure",    "suggestedMetric": "frontLeftTirePressure"},
     {"id": "PEUGEOT_TT_FL_740", "path": "Tires", "fmt": {"bix": 8,  "len": 8,  "max": 205,    "min": -50,                          "add": -50,                    "unit": "celsius"    }, "name": "Front left tire temperature", "suggestedMetric": "frontLeftTireTemperature"},
     {"id": "PEUGEOT_TT_FL_V2",  "path": "Tires", "fmt": {"bix": 16, "len": 8,  "max": 205,    "min": -50,                          "add": -50,                    "unit": "celsius"    }, "name": "Front left tire temperature", "suggestedMetric": "frontLeftTireTemperature"},
-    {"id": "PEUGEOT_TT_FL_F",   "path": "Tires", "fmt": {"bix": 32, "len": 8,  "max": 215,    "min": -40,                          "add": -40, "nullmax": 215,    "unit": "celsius"    }, "name": "Front left tire temperature"}
+    {"id": "PEUGEOT_TT_FL_F",   "path": "Tires", "fmt": {"bix": 32, "len": 8,  "max": 215,    "min": -40,                          "add": -40, "nullmax": 215,    "unit": "celsius"    }, "name": "Front left tire temperature", "suggestedMetric": "frontLeftTireTemperature"}
   ]},
 { "hdr": "740", "rax": "4C0", "fcm1": true, "dbg": true, "cmd": {"22": "A0F2"}, "freq": 15,
   "signals": [
@@ -1975,7 +1975,7 @@
     {"id": "PEUGEOT_TP_FR_V2",  "path": "Tires", "fmt": {"bix": 8,  "len": 8,  "max": 63.75,                            "div": 4,                                 "unit": "psi"        }, "name": "Front right tire pressure",    "suggestedMetric": "frontRightTirePressure"},
     {"id": "PEUGEOT_TT_FR_740", "path": "Tires", "fmt": {"bix": 8,  "len": 8,  "max": 205,    "min": -50,                          "add": -50,                    "unit": "celsius"    }, "name": "Front right tire temperature", "suggestedMetric": "frontRightTireTemperature"},
     {"id": "PEUGEOT_TT_FR_V2",  "path": "Tires", "fmt": {"bix": 16, "len": 8,  "max": 205,    "min": -50,                          "add": -50,                    "unit": "celsius"    }, "name": "Front right tire temperature", "suggestedMetric": "frontRightTireTemperature"},
-    {"id": "PEUGEOT_TT_FR_F",   "path": "Tires", "fmt": {"bix": 32, "len": 8,  "max": 215,    "min": -40,                          "add": -40, "nullmax": 215,    "unit": "celsius"    }, "name": "Front right tire temperature"}
+    {"id": "PEUGEOT_TT_FR_F",   "path": "Tires", "fmt": {"bix": 32, "len": 8,  "max": 215,    "min": -40,                          "add": -40, "nullmax": 215,    "unit": "celsius"    }, "name": "Front right tire temperature", "suggestedMetric": "frontRightTireTemperature"}
   ]},
 { "hdr": "740", "rax": "4C0", "fcm1": true, "dbg": true, "cmd": {"22": "A0F3"}, "freq": 15,
   "signals": [
@@ -1984,7 +1984,7 @@
     {"id": "PEUGEOT_TP_RR_V2",  "path": "Tires", "fmt": {"bix": 8,  "len": 8,  "max": 63.75,                            "div": 4,              "nullmin": 0,                    "unit": "psi"        }, "name": "Rear right tire pressure",    "suggestedMetric": "rearRightTirePressure"},
     {"id": "PEUGEOT_TT_RR_740", "path": "Tires", "fmt": {"bix": 8,  "len": 8,  "max": 205,    "min": -50,                          "add": -50,                                  "unit": "celsius"    }, "name": "Rear right tire temperature", "suggestedMetric": "rearRightTireTemperature"},
     {"id": "PEUGEOT_TT_RR_V2",  "path": "Tires", "fmt": {"bix": 16, "len": 8,  "max": 205,    "min": -50,                          "add": -50,                                  "unit": "celsius"    }, "name": "Rear right tire temperature", "suggestedMetric": "rearRightTireTemperature"},
-    {"id": "PEUGEOT_TT_RR_F",   "path": "Tires", "fmt": {"bix": 32, "len": 8,  "max": 215,    "min": -40,                          "add": -40,               "nullmax": 215,    "unit": "celsius"    }, "name": "Rear right tire temperature"}
+    {"id": "PEUGEOT_TT_RR_F",   "path": "Tires", "fmt": {"bix": 32, "len": 8,  "max": 215,    "min": -40,                          "add": -40,               "nullmax": 215,    "unit": "celsius"    }, "name": "Rear right tire temperature", "suggestedMetric": "rearRightTireTemperature"}
   ]},
 { "hdr": "740", "rax": "4C0", "fcm1": true, "dbg": true, "cmd": {"22": "A0F4"}, "freq": 15,
   "signals": [
@@ -1993,7 +1993,7 @@
     {"id": "PEUGEOT_TP_RL_V2",  "path": "Tires", "fmt": {"bix": 8,  "len": 8,  "max": 63.75,                            "div": 4,                                 "unit": "psi"        }, "name": "Rear left tire pressure",    "suggestedMetric": "rearLeftTirePressure"},
     {"id": "PEUGEOT_TT_RL_740", "path": "Tires", "fmt": {"bix": 8,  "len": 8,  "max": 205,    "min": -50,                          "add": -50,                    "unit": "celsius"    }, "name": "Rear left tire temperature", "suggestedMetric": "rearLeftTireTemperature"},
     {"id": "PEUGEOT_TT_RL_V2",  "path": "Tires", "fmt": {"bix": 16, "len": 8,  "max": 205,    "min": -50,                          "add": -50,                    "unit": "celsius"    }, "name": "Rear left tire temperature", "suggestedMetric": "rearLeftTireTemperature"},
-    {"id": "PEUGEOT_TT_RL_F",   "path": "Tires", "fmt": {"bix": 32, "len": 8,  "max": 215,    "min": -40,                          "add": -40, "nullmax": 215,    "unit": "celsius"    }, "name": "Rear left tire temperature"}
+    {"id": "PEUGEOT_TT_RL_F",   "path": "Tires", "fmt": {"bix": 32, "len": 8,  "max": 215,    "min": -40,                          "add": -40, "nullmax": 215,    "unit": "celsius"    }, "name": "Rear left tire temperature", "suggestedMetric": "rearLeftTireTemperature"}
   ]},
 { "hdr": "742", "rax": "4C2", "fcm1": true, "dbg": true, "cmd": {"22": "A077"}, "freq": 15,
   "signals": [
@@ -2494,7 +2494,7 @@
   ]},
 { "hdr": "7C0", "rax": "7C8", "dbg": true, "cmd": {"21": "13"}, "freq": 5,
   "signals": [
-    {"id": "PEUGEOT_BAT_V", "path": "Battery", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "Battery voltage"}
+    {"id": "PEUGEOT_BAT_V", "path": "Battery", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "Battery voltage", "suggestedMetric": "starterBatteryVoltage"}
   ]},
 { "hdr": "7C0", "rax": "7C8", "dbg": true, "cmd": {"21": "21"}, "freq": 0.25,
   "signals": [
@@ -2560,12 +2560,12 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "01"}, "freq": 1,
   "signals": [
-    {"id": "PEUGEOT_CALCULATED_LOAD_7E0",       "path": "Engine",   "fmt": {            "len": 8,  "max": 100,                  "mul": 100, "div": 255,              "unit": "percent"           }, "name": "Calculated load"},
+    {"id": "PEUGEOT_CALCULATED_LOAD_7E0",       "path": "Engine",   "fmt": {            "len": 8,  "max": 100,                  "mul": 100, "div": 255,              "unit": "percent"           }, "name": "Calculated load",                   "suggestedMetric": "engineLoad"},
     {"id": "PEUGEOT_MAP_7E0",                   "path": "Engine",   "fmt": {"bix": 32,  "len": 8,  "max": 255,                                                       "unit": "kilopascal"        }, "name": "Manifold absolute pressure",        "suggestedMetric": "absoluteBoostPressure"},
     {"id": "PEUGEOT_INTAKE_AIR_7E0",            "path": "Engine",   "fmt": {"bix": 40,  "len": 8,  "max": 215,      "min": -40,                          "add": -40, "unit": "celsius"           }, "name": "Intake air temperature",            "suggestedMetric": "intakeAirTemperature"},
     {"id": "PEUGEOT_ATMOSPHERE_PRESSURE",       "path": "Engine",   "fmt": {"bix": 48,  "len": 8,  "max": 255,                                                       "unit": "kilopascal"        }, "name": "Atmospheric pressure",              "suggestedMetric": "barometricPressure"},
-    {"id": "PEUGEOT_COOLANT_TEMP_7E0",          "path": "Engine",   "fmt": {"bix": 56,  "len": 8,  "max": 215,      "min": -40,                          "add": -40, "unit": "celsius"           }, "name": "Coolant temperature"},
-    {"id": "PEUGEOT_ENGINE_SPEED_7E0",          "path": "Engine",   "fmt": {"bix": 64,  "len": 16, "max": 16383.75,                         "div": 4,                "unit": "rpm"               }, "name": "Engine speed"},
+    {"id": "PEUGEOT_COOLANT_TEMP_7E0",          "path": "Engine",   "fmt": {"bix": 56,  "len": 8,  "max": 215,      "min": -40,                          "add": -40, "unit": "celsius"           }, "name": "Coolant temperature",               "suggestedMetric": "engineCoolantTemperature"},
+    {"id": "PEUGEOT_ENGINE_SPEED_7E0",          "path": "Engine",   "fmt": {"bix": 64,  "len": 16, "max": 16383.75,                         "div": 4,                "unit": "rpm"               }, "name": "Engine speed",                      "suggestedMetric": "engineSpeed"},
     {"id": "PEUGEOT_VEHICLE_SPEED_7E0",         "path": "Movement", "fmt": {"bix": 80,  "len": 8,  "max": 255,                                                       "unit": "kilometersPerHour" }, "name": "Vehicle speed",                     "suggestedMetric": "speed"},
     {"id": "PEUGEOT_ENGINE_RUN_TIME",           "path": "Engine",   "fmt": {"bix": 88,  "len": 16, "max": 65535,                                                     "unit": "seconds"           }, "name": "Engine run time"},
     {"id": "PEUGEOT_THROTTLE_SENSOR_POSITION",  "path": "Engine",   "fmt": {"bix": 104, "len": 8,  "max": 100,                  "mul": 100, "div": 255,              "unit": "percent"           }, "name": "Throttle sensor position"},
@@ -2631,7 +2631,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "0D"}, "freq": 1,
   "signals": [
-    {"id": "PEUGEOT_VSS_21", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Vehicle speed"}
+    {"id": "PEUGEOT_VSS_21", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "0E"}, "freq": 1,
   "signals": [
@@ -2643,7 +2643,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "10"}, "freq": 1,
   "signals": [
-    {"id": "PEUGEOT_MAF_21", "path": "Engine", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "gramsPerSecond" }, "name": "Mass air flow"}
+    {"id": "PEUGEOT_MAF_21", "path": "Engine", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "gramsPerSecond" }, "name": "Mass air flow", "suggestedMetric": "massAirFlow"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "11"}, "freq": 1,
   "signals": [
@@ -2887,6 +2887,7 @@
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "62"}, "freq": 5,
   "signals": [
     {"id": "PEUGEOT_EOP_7E0", "path": "Engine", "fmt": {           "len": 16, "max": 65535,                                         "unit": "kilopascal" }, "name": "Engine oil pressure"},
+    {"id": "PEUGEOT_EOT_7E0", "path": "Engine", "fmt": {"bix": 56, "len": 16, "max": 6280,  "min": -273, "div": 10, "add": -273.14, "unit": "celsius"    }, "name": "Engine oil temperature"},
     {"id": "PEUGEOT_EOT_V4",  "path": "Engine", "fmt": {"bix": 56, "len": 16, "max": 6280,  "min": -273, "div": 10, "add": -273.14, "unit": "celsius"    }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "63"}, "freq": 1,
@@ -3068,7 +3069,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "011D"}, "freq": 5,
   "signals": [
-    {"id": "PEUGEOT_ECT_V2", "path": "Engine", "fmt": { "len": 8, "max": 191, "min": -64, "add": -64, "unit": "celsius" }, "name": "Engine coolant temperature", "suggestedMetric": "engineCoolantTemperature"}
+    {"id": "PEUGEOT_ECT_V2", "path": "Engine", "fmt": { "len": 8, "max": 191, "min": -64, "add": -64, "unit": "celsius" }, "name": "Engine coolant temperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0127"}, "freq": 5,
   "signals": [
@@ -3335,8 +3336,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1935"}, "freq": 5,
   "signals": [
-    {"id": "PEUGEOT_INT_MANIFOLD_AIR_T", "path": "Engine", "fmt": { "len": 16, "max": 65495, "min": -40, "add": -40, "unit": "fahrenheit" }, "name": "Intake manifold air temperature", "suggestedMetric": "intakeAirTemperature"},
-    {"id": "PEUGEOT_IAT_1935",           "path": "Engine", "fmt": { "len": 16, "max": 65495, "min": -40, "add": -40, "unit": "fahrenheit" }, "name": "Intake manifold air temperature"}
+    {"id": "PEUGEOT_INT_MANIFOLD_AIR_T", "path": "Engine", "fmt": { "len": 16, "max": 65495, "min": -40, "add": -40, "unit": "fahrenheit" }, "name": "Intake manifold air temperature", "suggestedMetric": "intakeAirTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1997"}, "freq": 1,
   "signals": [
@@ -3545,15 +3545,13 @@
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"21": "5C"}, "freq": 5,
   "signals": [
-    {"id": "PEUGEOT_ATF_T_7E1",       "path": "Transmission", "fmt": {"bix": 32, "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Transmission fluid temperature",           "suggestedMetric": "transmissionFluidTemperature"},
-    {"id": "PEUGEOT_ATF_T_3RDGEN_V2", "path": "Engine",       "fmt": {"bix": 32, "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Automatic transmission fluid temperature"}
+    {"id": "PEUGEOT_ATF_T_7E1", "path": "Transmission", "fmt": {"bix": 32, "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"21": "72"}, "freq": 5,
   "signals": [
     {"id": "PEUGEOT_ATF_T_VAR_1_7E1", "path": "Transmission", "fmt": {"bix": 32, "len": 16, "max": 1023.9843, "div": 64, "unit": "fahrenheit" }, "name": "Transmission fluid temperature, variant 1"},
     {"id": "PEUGEOT_ATF_T_VAR_1_V3",  "path": "Transmission", "fmt": {"bix": 32, "len": 16, "max": 1023.9843, "div": 64, "unit": "fahrenheit" }, "name": "Transmission fluid temperature, variant 1", "suggestedMetric": "transmissionFluidTemperature"},
-    {"id": "PEUGEOT_ATF_T_7E1_V2",    "path": "Transmission", "fmt": {"bix": 32, "len": 16, "max": 1023,      "div": 64, "unit": "fahrenheit" }, "name": "Transmission fluid temperature",            "suggestedMetric": "transmissionFluidTemperature"},
-    {"id": "PEUGEOT_ATF_T_V4",        "path": "Transmission", "fmt": {"bix": 32, "len": 16, "max": 1023,      "div": 64, "unit": "fahrenheit" }, "name": "Transmission fluid temperature"}
+    {"id": "PEUGEOT_ATF_T_7E1_V3",    "path": "Transmission", "fmt": {"bix": 32, "len": 16, "max": 1023,      "div": 64, "unit": "fahrenheit" }, "name": "Transmission fluid temperature",            "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"21": "82"}, "freq": 5,
   "signals": [
@@ -3574,8 +3572,7 @@
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "04FE"}, "freq": 5,
   "signals": [
     {"id": "PEUGEOT_TRANS_T_VAR_2_V2", "path": "Transmission", "fmt": { "len": 8, "max": 419, "min": -40, "mul": 9,   "div": 5, "add": -40, "unit": "fahrenheit" }, "name": "Transmission temperature, variant 2"},
-    {"id": "PEUGEOT_ATF_T_V2",         "path": "Transmission", "fmt": { "len": 8, "max": 300, "min": -30, "mul": 1.8,           "add": -40, "unit": "fahrenheit" }, "name": "Transmission temperature",            "suggestedMetric": "transmissionFluidTemperature"},
-    {"id": "PEUGEOT_ATF_T_2",          "path": "Transmission", "fmt": { "len": 8, "max": 300, "min": -30, "mul": 1.8,           "add": -40, "unit": "fahrenheit" }, "name": "Transmission temperature"}
+    {"id": "PEUGEOT_ATF_T_V2",         "path": "Transmission", "fmt": { "len": 8, "max": 300, "min": -30, "mul": 1.8,           "add": -40, "unit": "fahrenheit" }, "name": "Transmission temperature",            "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "08DF"}, "freq": 5,
   "signals": [
@@ -3591,8 +3588,8 @@
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "5043"}, "freq": 5,
   "signals": [
-    {"id": "PEUGEOT_ATF_T_7E1_2",   "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"},
-    {"id": "PEUGEOT_ATF_T_7E1_7E1", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature"}
+    {"id": "PEUGEOT_ATF_T_7E1_2",  "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"},
+    {"id": "PEUGEOT_ATF_T_7E1_V2", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "5503"}, "freq": 0.25,
   "signals": [
@@ -3968,8 +3965,7 @@
   ]},
 { "hdr": "DA18", "rax": "18", "dbg": true, "cmd": {"22": "04FE"}, "freq": 5,
   "signals": [
-    {"id": "PEUGEOT_ATF_T_V3",     "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature",           "suggestedMetric": "transmissionFluidTemperature"},
-    {"id": "PEUGEOT_ATF_T_4THGEN", "path": "Engine",       "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Automatic transmission fluid temperature"}
+    {"id": "PEUGEOT_ATF_T_V3", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "DA18", "rax": "18", "dbg": true, "cmd": {"22": "051A"}, "freq": 0.25,
   "signals": [
