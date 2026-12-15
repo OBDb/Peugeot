@@ -3650,6 +3650,14 @@
   "signals": [
     {"id": "PEUGEOT_TOT", "path": "Transmission", "fmt": { "len": 16, "max": 512, "min": -512, "div": 4, "sign": true, "unit": "fahrenheit" }, "name": "Transmission oil temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "0121"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_RAW_DA10_0121", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of DA10 22 0121", "description": "Captured to learn this reply's layout. Candidate: engine oil temperature."}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "022A"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_RAW_DA10_022A", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of DA10 22 022A", "description": "Captured to learn this reply's layout. Candidate: engine oil pressure."}
+  ]},
 { "hdr": "DA10", "rax": "10", "din": "03", "dbg": true, "cmd": {"22": "1000"}, "freq": 1,
   "signals": [
     {"id": "PEUGEOT_RPM_V2", "path": "Engine", "fmt": { "len": 16, "max": 16383, "div": 4, "unit": "rpm" }, "name": "Engine RPM", "suggestedMetric": "engineSpeed"}
@@ -3946,6 +3954,10 @@
 { "hdr": "DA10", "rax": "10", "din": "03", "dbg": true, "cmd": {"22": "392B"}, "freq": 60,
   "signals": [
     {"id": "PEUGEOT_NOX_LOAD_PCT", "path": "Emissions", "fmt": { "len": 16, "max": 100, "mul": 100, "div": 65535, "unit": "percent" }, "name": "NOx storage catalyst load"}
+  ]},
+{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "B010"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_RAW_DA10_B010", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of DA10 22 B010", "description": "Captured to learn this reply's layout. Candidate: transmission fluid temperature."}
   ]},
 { "hdr": "DA18", "dbg": true, "cmd": {"22": "1D07"}, "freq": 1,
   "signals": [
