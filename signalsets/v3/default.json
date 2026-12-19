@@ -4579,6 +4579,22 @@
     {"id": "PEUGEOT_PASSENGER_DOOR_OPEN", "path": "Doors", "fmt": {"bix": 5, "len": 1, "max": 1, "unit": "noyes" }, "name": "Passenger door open"},
     {"id": "PEUGEOT_DRIVER_DOOR_OPEN",    "path": "Doors", "fmt": {"bix": 6, "len": 1, "max": 1, "unit": "noyes" }, "name": "Driver door open"},
     {"id": "PEUGEOT_TRUNK_OPEN",          "path": "Doors", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "noyes" }, "name": "Trunk open"}
+  ]},
+{ "hdr": "DAC7", "rax": "C7", "dbg": true, "cmd": {"22": "31D0"}, "freq": 15,
+  "signals": [
+    {"id": "PEUGEOT_TP_FL_2", "path": "Tires", "fmt": { "len": 16, "max": 65.535, "div": 1000, "nullmin": 0, "nullmax": 65.535, "unit": "bars" }, "name": "Front left tire pressure", "suggestedMetric": "frontLeftTirePressure"}
+  ]},
+{ "hdr": "DAC7", "rax": "C7", "dbg": true, "cmd": {"22": "31D1"}, "freq": 15,
+  "signals": [
+    {"id": "PEUGEOT_TP_FR_2", "path": "Tires", "fmt": { "len": 16, "max": 65.535, "div": 1000, "nullmin": 0, "nullmax": 65.535, "unit": "bars" }, "name": "Front right tire pressure", "suggestedMetric": "frontRightTirePressure"}
+  ]},
+{ "hdr": "DAC7", "rax": "C7", "dbg": true, "cmd": {"22": "31D2"}, "freq": 15,
+  "signals": [
+    {"id": "PEUGEOT_TP_RR_2", "path": "Tires", "fmt": { "len": 16, "max": 65.535, "div": 1000, "nullmin": 0, "nullmax": 65.535, "unit": "bars" }, "name": "Rear right tire pressure", "suggestedMetric": "rearRightTirePressure"}
+  ]},
+{ "hdr": "DAC7", "rax": "C7", "dbg": true, "cmd": {"22": "31D3"}, "freq": 15,
+  "signals": [
+    {"id": "PEUGEOT_TP_RL_2", "path": "Tires", "fmt": { "len": 16, "max": 65.535, "div": 1000, "nullmin": 0, "nullmax": 65.535, "unit": "bars" }, "name": "Rear left tire pressure", "suggestedMetric": "rearLeftTirePressure"}
   ]}
 ]
 }
