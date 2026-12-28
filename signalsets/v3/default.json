@@ -15,9 +15,243 @@
     { "hdr": "DAC7",                            "type": "tpms" }
   ],
   "commands": [
+{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "4005"}, "freq": 3600,
+  "signals": [
+    {"id": "PEUGEOT_TID_FL_V2", "path": "Tires", "fmt": { "len": 32, "max": 4294967295, "unit": "hex" }, "name": "Front left tire sensor ID"}
+  ]},
+{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "4006"}, "freq": 3600,
+  "signals": [
+    {"id": "PEUGEOT_TID_FR_V2", "path": "Tires", "fmt": { "len": 32, "max": 4294967295, "unit": "hex" }, "name": "Front right tire sensor ID"}
+  ]},
+{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "4007"}, "freq": 3600,
+  "signals": [
+    {"id": "PEUGEOT_TID_RR_V2", "path": "Tires", "fmt": { "len": 32, "max": 4294967295, "unit": "hex" }, "name": "Rear right tire sensor ID"}
+  ]},
+{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "4008"}, "freq": 3600,
+  "signals": [
+    {"id": "PEUGEOT_TID_RL_V2", "path": "Tires", "fmt": { "len": 32, "max": 4294967295, "unit": "hex" }, "name": "Rear left tire sensor ID"}
+  ]},
+{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "4047"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_BCM_BRAKE_SENS", "path": "Control", "fmt": { "len": 16, "max": 64, "mul": 64, "div": 65535, "unit": "volts" }, "name": "Brake sensor reference"}
+  ]},
+{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "5005"}, "freq": 15,
+  "signals": [
+    {"id": "PEUGEOT_TP_FL_241", "path": "Tires", "fmt": { "len": 16, "max": 4095.9375, "div": 16, "unit": "kilopascal" }, "name": "Front left tire pressure", "suggestedMetric": "frontLeftTirePressure"}
+  ]},
+{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "5006"}, "freq": 15,
+  "signals": [
+    {"id": "PEUGEOT_TP_FR_241", "path": "Tires", "fmt": { "len": 16, "max": 4095.9375, "div": 16, "unit": "kilopascal" }, "name": "Front right tire pressure", "suggestedMetric": "frontRightTirePressure"}
+  ]},
+{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "5007"}, "freq": 15,
+  "signals": [
+    {"id": "PEUGEOT_TP_RR_241", "path": "Tires", "fmt": { "len": 16, "max": 4095.9375, "div": 16, "unit": "kilopascal" }, "name": "Rear right tire pressure", "suggestedMetric": "rearRightTirePressure"}
+  ]},
+{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "5008"}, "freq": 15,
+  "signals": [
+    {"id": "PEUGEOT_TP_RL_241", "path": "Tires", "fmt": { "len": 16, "max": 4095.9375, "div": 16, "unit": "kilopascal" }, "name": "Rear left tire pressure", "suggestedMetric": "rearLeftTirePressure"}
+  ]},
+{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "8057"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_BCM_BRAKE_LIGHTS_241", "path": "Control", "fmt": {"bix": 6, "len": 1, "max": 1, "unit": "scalar" }, "name": "Brake lights"}
+  ]},
+{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "9027"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_BCM_RAIN_SENS", "path": "Engine", "fmt": {"bix": 4, "len": 1, "max": 1, "unit": "scalar" }, "name": "Rain sensor"}
+  ]},
+{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "90B1"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_BCM_BAT_V_V2", "path": "Battery", "fmt": { "len": 16, "max": 63.99, "div": 1024, "unit": "volts" }, "name": "Battery voltage"}
+  ]},
+{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "90B2"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_BCM_AMBIENT_LIGHT", "path": "Lights", "fmt": { "len": 16, "max": 64, "mul": 64, "div": 65535, "unit": "volts" }, "name": "Ambient light sensor"}
+  ]},
+{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "90B3"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_BCM_OUTDOOR_LIGHTING", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Outdoor lighting condition"}
+  ]},
+{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "90B6"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_BCM_BRAKE_LIGHTS_RIGHT_PWM", "path": "Control", "fmt": { "len": 16, "max": 200, "mul": 40, "div": 13107, "unit": "percent" }, "name": "Brake lights right PWM"}
+  ]},
+{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "90B7"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_BCM_BRAKE_LIGHTS", "path": "Control", "fmt": { "len": 16, "max": 200, "mul": 40, "div": 13107, "unit": "percent" }, "name": "Brake lights left PWM"}
+  ]},
+{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "90C2"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_BCM_ILLUMINATION", "path": "Engine", "fmt": { "len": 16, "max": 200, "mul": 40, "div": 13107, "unit": "percent" }, "name": "Illumination of emergency button"}
+  ]},
+{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "90C3"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_BCM_LOW_BEAM_LEFT", "path": "Engine", "fmt": { "len": 16, "max": 200, "mul": 40, "div": 13107, "unit": "percent" }, "name": "Low beam left PWM"}
+  ]},
+{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "90C4"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_BCM_LOW_BEAM_RIGHT", "path": "Engine", "fmt": { "len": 16, "max": 200, "mul": 40, "div": 13107, "unit": "percent" }, "name": "Low beam right PWM"}
+  ]},
+{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "90C5"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_BCM_SIDE_LIGHT_LEFT", "path": "Lights", "fmt": { "len": 16, "max": 200, "mul": 40, "div": 13107, "unit": "percent" }, "name": "Side light left PWM"}
+  ]},
+{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "90C7"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_BCM_SIDE_LIGHT_RIGHT", "path": "Lights", "fmt": { "len": 16, "max": 200, "mul": 40, "div": 13107, "unit": "percent" }, "name": "Side light right PWM"}
+  ]},
+{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "90F8"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_BCM_BAT_ST_CHG", "path": "Battery", "fmt": { "len": 16, "max": 200, "mul": 40, "div": 13107, "unit": "percent" }, "name": "Battery state of charge, body module"}
+  ]},
+{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "C05C"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_BCM_TIRE_LEFT_FRONT", "path": "Tires", "fmt": { "len": 32, "max": 100, "min": -397214, "mul": -1, "div": 10810, "add": 100, "unit": "percent" }, "name": "Tire left front signal quality"}
+  ]},
+{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "C05D"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_BCM_TIRE_LEFT_REAR", "path": "Tires", "fmt": { "len": 32, "max": 100, "min": -397214, "mul": -1, "div": 10810, "add": 100, "unit": "percent" }, "name": "Tire left rear signal quality"}
+  ]},
+{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "C05E"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_BCM_TIRE_RIGHT_FRONT", "path": "Tires", "fmt": { "len": 32, "max": 100, "min": -397214, "mul": -1, "div": 10810, "add": 100, "unit": "percent" }, "name": "Tire right front signal quality"}
+  ]},
+{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "C05F"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_BCM_TIRE_RIGHT_REAR", "path": "Tires", "fmt": { "len": 32, "max": 100, "min": -397214, "mul": -1, "div": 10810, "add": 100, "unit": "percent" }, "name": "Tire right rear signal quality"}
+  ]},
+{ "hdr": "241", "rax": "641", "dbg": true, "cmd": {"22": "CA43"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_BCM_BRAKE_PEDAL_POS", "path": "Control", "fmt": { "len": 16, "max": 64, "mul": 64, "div": 65535, "unit": "volts" }, "name": "Brake pedal position sensor"}
+  ]},
+{ "hdr": "242", "rax": "642", "dbg": true, "cmd": {"22": "401B"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_STEER_T_CALC", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "STEER temperature calculated"}
+  ]},
+{ "hdr": "242", "rax": "642", "dbg": true, "cmd": {"22": "4074"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_STEER_STEER_ANG_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "STEER steering angle, raw count"}
+  ]},
+{ "hdr": "242", "rax": "642", "dbg": true, "cmd": {"22": "40AC"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_STEER_DRIVER_DEMAND", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "STEER driver demand torque, raw count"}
+  ]},
+{ "hdr": "242", "rax": "642", "dbg": true, "cmd": {"22": "40AF"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_STEER_BACKUP_SYSTEM", "path": "Engine", "fmt": {"bix": 1, "len": 1, "max": 1, "unit": "scalar" }, "name": "STEER backup system calibration status"}
+  ]},
+{ "hdr": "242", "rax": "642", "dbg": true, "cmd": {"22": "40BD"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_STEER_VSS", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "STEER vehicle speed"}
+  ]},
+{ "hdr": "242", "rax": "642", "dbg": true, "cmd": {"22": "8078"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_STEER_BAT_V", "path": "Battery", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "STEER battery voltage"}
+  ]},
+{ "hdr": "243", "rax": "643", "dbg": true, "cmd": {"22": "402D"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_ABS_V", "path": "Control", "fmt": { "len": 8, "max": 17.08, "mul": 67, "div": 1000, "unit": "volts" }, "name": "Anti-lock brake voltage"}
+  ]},
+{ "hdr": "243", "rax": "643", "dbg": true, "cmd": {"22": "402F"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_ABS_REQUIRED_TQ", "path": "Control", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Anti-lock brake required torque"}
+  ]},
+{ "hdr": "243", "rax": "643", "dbg": true, "cmd": {"22": "4030"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_ABS_TRANSMITTED_TQ", "path": "Control", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Anti-lock brake transmitted torque"}
+  ]},
+{ "hdr": "243", "rax": "643", "dbg": true, "cmd": {"22": "4031"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_ABS_STEER_WHL_ANG", "path": "Control", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Anti-lock brake steering wheel angle, raw count"}
+  ]},
+{ "hdr": "243", "rax": "643", "dbg": true, "cmd": {"22": "4051"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_FL_WHL_SPD_V2", "path": "Tires", "fmt": { "len": 8, "max": 160, "mul": 0.627451, "unit": "kilometersPerHour" }, "name": "Front left wheel speed"}
+  ]},
+{ "hdr": "243", "rax": "643", "dbg": true, "cmd": {"22": "4052"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_FR_WHL_SPD_V2", "path": "Tires", "fmt": { "len": 8, "max": 160, "mul": 0.627451, "unit": "kilometersPerHour" }, "name": "Front right wheel speed"}
+  ]},
+{ "hdr": "243", "rax": "643", "dbg": true, "cmd": {"22": "4053"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_RR_WHL_SPD_V3", "path": "Tires", "fmt": { "len": 8, "max": 160, "mul": 0.627451, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"}
+  ]},
+{ "hdr": "243", "rax": "643", "dbg": true, "cmd": {"22": "4054"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_RL_WHL_SPD_V3", "path": "Tires", "fmt": { "len": 8, "max": 160, "mul": 0.627451, "unit": "kilometersPerHour" }, "name": "Rear left wheel speed"}
+  ]},
+{ "hdr": "243", "rax": "643", "dbg": true, "cmd": {"22": "406D"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_ABS_LATERAL_ACCEL", "path": "Control", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Anti-lock brake lateral acceleration signal"}
+  ]},
+{ "hdr": "243", "rax": "643", "dbg": true, "cmd": {"22": "406E"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_ABS_LONGITUDINAL_SIG", "path": "Control", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Anti-lock brake longitudinal signal"}
+  ]},
+{ "hdr": "243", "rax": "643", "dbg": true, "cmd": {"22": "406F"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_ABS_YAW_RATE_SIG", "path": "Control", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Anti-lock brake yaw rate signal"}
+  ]},
+{ "hdr": "243", "rax": "643", "dbg": true, "cmd": {"22": "4070"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_ABS_P_SENS", "path": "Control", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Anti-lock brake pressure sensor"}
+  ]},
+{ "hdr": "243", "rax": "643", "dbg": true, "cmd": {"22": "4071"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_ABS_PMP_V", "path": "Control", "fmt": { "len": 8, "max": 17.08, "mul": 67, "div": 1000, "unit": "volts" }, "name": "Anti-lock brake pump voltage"}
+  ]},
+{ "hdr": "243", "rax": "643", "dbg": true, "cmd": {"22": "4075"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_ABS_BRAKE_PEDAL",     "path": "Control", "fmt": {          "len": 1, "max": 1, "unit": "scalar" }, "name": "Anti-lock brake brake pedal pressed"},
+    {"id": "PEUGEOT_ABS_LOW_BRAKE_FLUID", "path": "Control", "fmt": {"bix": 4, "len": 1, "max": 1, "unit": "scalar" }, "name": "Anti-lock brake low brake fluid"}
+  ]},
+{ "hdr": "243", "rax": "643", "dbg": true, "cmd": {"22": "4159"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_ABS_VACUUM_SENS", "path": "Control", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Anti-lock brake vacuum sensor"}
+  ]},
+{ "hdr": "254", "rax": "654", "dbg": true, "cmd": {"22": "4017"}, "freq": 3600,
+  "signals": [
+    {"id": "PEUGEOT_HANDBARKE_CYCLES_CNT", "path": "Engine", "fmt": { "len": 32, "max": 4294967295, "unit": "scalar" }, "name": "Handbrake, cycles counter"}
+  ]},
+{ "hdr": "254", "rax": "654", "dbg": true, "cmd": {"22": "401B"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_HANDBARKE_CALC_T", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Handbrake, calculated temperature"}
+  ]},
+{ "hdr": "254", "rax": "654", "dbg": true, "cmd": {"22": "411B"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_HANDBRAKE_PWM", "path": "Control", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Handbrake, PWM"}
+  ]},
+{ "hdr": "254", "rax": "654", "dbg": true, "cmd": {"22": "411D"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_HANDBRAKE_BUTTON_POS", "path": "Control", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Handbrake, button position"}
+  ]},
+{ "hdr": "254", "rax": "654", "dbg": true, "cmd": {"22": "411E"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_HANDBARKE_STAT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Handbrake, status"}
+  ]},
+{ "hdr": "254", "rax": "654", "dbg": true, "cmd": {"22": "4120"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_HANDBRAKE_MOTOR", "path": "Control", "fmt": {"bix": 6, "len": 1, "max": 1, "unit": "scalar" }, "name": "Handbrake, motor command"}
+  ]},
+{ "hdr": "254", "rax": "654", "dbg": true, "cmd": {"22": "4134"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_HANDBRAKE_ROPE_POS", "path": "Control", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Handbrake, rope position, raw count"}
+  ]},
+{ "hdr": "254", "rax": "654", "dbg": true, "cmd": {"22": "4180"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_HANDBARKE", "path": "Engine", "fmt": {"bix": 6, "len": 1, "max": 1, "unit": "scalar" }, "name": "Handbrake, calibration status"}
+  ]},
+{ "hdr": "254", "rax": "654", "dbg": true, "cmd": {"22": "8000"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_HANDBRAKE_BAT_V", "path": "Control", "fmt": { "len": 8, "max": 25, "mul": 5, "div": 51, "unit": "volts" }, "name": "Handbrake, battery voltage"}
+  ]},
+{ "hdr": "254", "rax": "654", "dbg": true, "cmd": {"22": "C017"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_HANDBRAKE_REASON", "path": "Control", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Handbrake, reason for release"}
+  ]},
 { "hdr": "6A2", "rax": "682", "fcm1": true, "dbg": true, "cmd": {"22": "D402"}, "freq": 1,
   "signals": [
-    {"id": "PEUGEOT_VSS_V2", "path": "Movement", "fmt": { "len": 16, "max": 1000, "div": 10, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed"}
+    {"id": "PEUGEOT_VSS_V2",  "path": "Movement", "fmt": { "len": 16, "max": 1000, "div": 10,  "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed"},
+    {"id": "PEUGEOT_L_E_VSS", "path": "Movement", "fmt": { "len": 16, "max": 511,  "div": 128, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed"}
   ]},
 { "hdr": "6A2", "rax": "682", "fcm1": true, "dbg": true, "cmd": {"22": "D434"}, "freq": 5,
   "signals": [
@@ -29,7 +263,8 @@
   ]},
 { "hdr": "6A2", "rax": "682", "fcm1": true, "dbg": true, "cmd": {"22": "D49C"}, "freq": 30,
   "signals": [
-    {"id": "PEUGEOT_ODO_6A2", "path": "Trips", "fmt": { "len": 32, "max": 4294967295, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
+    {"id": "PEUGEOT_ODO_6A2",     "path": "Trips", "fmt": { "len": 32, "max": 4294967295, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"},
+    {"id": "PEUGEOT_L_E_ODO_6A2", "path": "Trips", "fmt": { "len": 24, "max": 16777215,   "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
 { "hdr": "6A2", "rax": "682", "fcm1": true, "dbg": true, "cmd": {"22": "D802"}, "freq": 0.25,
   "signals": [
@@ -93,7 +328,8 @@
   ]},
 { "hdr": "6A6", "rax": "686", "fcm1": true, "dbg": true, "cmd": {"22": "D49C"}, "freq": 30,
   "signals": [
-    {"id": "PEUGEOT_ODO_6A6", "path": "Trips", "fmt": { "len": 32, "max": 429496729, "div": 10, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
+    {"id": "PEUGEOT_ODO_6A6",     "path": "Trips", "fmt": { "len": 32, "max": 429496729,  "div": 10, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"},
+    {"id": "PEUGEOT_L_E_ODO_6A6", "path": "Trips", "fmt": { "len": 32, "max": 4294967295,            "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
 { "hdr": "6A6", "rax": "686", "fcm1": true, "dbg": true, "cmd": {"22": "D709"}, "freq": 1,
   "signals": [
@@ -122,7 +358,8 @@
   ]},
 { "hdr": "6A6", "rax": "686", "fcm1": true, "dbg": true, "cmd": {"22": "DCB6"}, "freq": 0.25,
   "signals": [
-    {"id": "PEUGEOT_ELEC_MACHINE_TQ", "path": "Engine", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "newtonMeters" }, "name": "Electric machine torque"}
+    {"id": "PEUGEOT_ELEC_MACHINE_TQ",     "path": "Engine", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10,                 "sign": true, "unit": "newtonMeters" }, "name": "Electric machine torque"},
+    {"id": "PEUGEOT_L_E_ELEC_MACHINE_TQ", "path": "Engine", "fmt": { "len": 16, "max": 4915, "min": -1638, "div": 10, "add": -1638.3,               "unit": "newtonMeters" }, "name": "Electric machine torque"}
   ]},
 { "hdr": "6A8", "rax": "688", "fcm1": true, "din": "C0", "dbg": true, "cmd": {"22": "D400"}, "freq": 0.25,
   "signals": [
@@ -310,7 +547,8 @@
   ]},
 { "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D472"}, "freq": 1,
   "signals": [
-    {"id": "PEUGEOT_LOW_P_FUEL_PMP", "path": "Fuel", "fmt": { "len": 16, "max": 327, "min": -327, "div": 100.0000022352, "sign": true, "unit": "percent" }, "name": "Low pressure fuel pump actuator duty cycle"}
+    {"id": "PEUGEOT_LOW_P_FUEL_PMP",   "path": "Fuel", "fmt": { "len": 16, "max": 327,   "min": -327, "div": 100.0000022352, "sign": true, "unit": "percent" }, "name": "Low pressure fuel pump actuator duty cycle"},
+    {"id": "PEUGEOT_L_LOW_P_FUEL_PMP", "path": "Fuel", "fmt": { "len": 16, "max": 65535,                                                   "unit": "scalar"  }, "name": "Low pressure fuel pump actuator duty cycle, raw"}
   ]},
 { "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D474"}, "freq": 0.25,
   "signals": [
@@ -1718,7 +1956,8 @@
   ]},
 { "hdr": "6B4", "rax": "694", "fcm1": true, "dbg": true, "cmd": {"22": "D49C"}, "freq": 1,
   "signals": [
-    {"id": "PEUGEOT_ODO_V2", "path": "Trips", "fmt": { "len": 32, "max": 4294967, "div": 1000, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
+    {"id": "PEUGEOT_ODO_V2",  "path": "Trips", "fmt": { "len": 32, "max": 4294967, "div": 1000, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"},
+    {"id": "PEUGEOT_L_E_ODO", "path": "Trips", "fmt": { "len": 32, "max": 4194303, "div": 1024, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
 { "hdr": "6B4", "rax": "694", "fcm1": true, "dbg": true, "cmd": {"22": "D4B5"}, "freq": 3600,
   "signals": [
@@ -1870,7 +2109,8 @@
   ]},
 { "hdr": "6B4", "rax": "694", "fcm1": true, "dbg": true, "cmd": {"22": "D863"}, "freq": 5,
   "signals": [
-    {"id": "PEUGEOT_HV_BATT_SOC", "path": "Battery", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Traction battery state of charge"}
+    {"id": "PEUGEOT_HV_BATT_SOC",   "path": "Battery", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Traction battery state of charge"},
+    {"id": "PEUGEOT_L_HV_BATT_SOC", "path": "Battery", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Traction battery state of charge", "suggestedMetric": "stateOfCharge"}
   ]},
 { "hdr": "6B4", "rax": "694", "fcm1": true, "dbg": true, "cmd": {"22": "D865"}, "freq": 1,
   "signals": [
@@ -3203,6 +3443,94 @@
     {"id": "PEUGEOT_FUEL_INJ_TIM", "path": "Fuel",   "fmt": {           "len": 8, "max": 32.64, "mul": 16, "div": 125, "unit": "milliseconds" }, "name": "Fuel injection timing"},
     {"id": "PEUGEOT_INJ_WIDTH",    "path": "Engine", "fmt": {"bix": 16, "len": 8, "max": 32.64, "mul": 16, "div": 125, "unit": "milliseconds" }, "name": "Injector pulse width"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0004"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_ENG_LOAD", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Engine, load"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0005"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_ECT_V3", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine coolant temperature"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "000B"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_INT_MAP", "path": "Engine", "fmt": { "len": 8, "max": 300, "mul": 20, "div": 17, "unit": "kilopascal" }, "name": "Intake manifold absolute pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "000C"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_RPM_V3", "path": "Movement", "fmt": { "len": 16, "max": 16383, "div": 4, "unit": "rpm" }, "name": "Engine RPM"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "000D"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_VSS_V3", "path": "Movement", "fmt": { "len": 8, "max": 255, "nullmax": 255, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "000F"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_IAT_1", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Intake air temperature 1"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "0010"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_MAF", "path": "Engine", "fmt": { "len": 16, "max": 655.35, "mul": 100, "div": 10000, "unit": "gramsPerSecond" }, "name": "Mass airflow sensor", "suggestedMetric": "massAirFlow"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0021"}, "freq": 30,
+  "signals": [
+    {"id": "PEUGEOT_DIST_MIL_ON", "path": "Trips", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Distance with MIL on"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0023"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_FUEL_RAIL_P_V2", "path": "Fuel", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "unknown" }, "name": "Fuel rail pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "002C"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_EGR_TGT_POS", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Exhaust gas recirculation, target position"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "002D"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_EGR_DEV_SET", "path": "Engine", "fmt": { "len": 8, "max": 99.21, "min": -100, "mul": 25, "div": 32, "add": -100, "unit": "percent" }, "name": "Exhaust gas recirculation deviation from the set"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "002F"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_FLI_V3", "path": "Fuel", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Fuel remaining", "suggestedMetric": "fuelTankLevel"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0030"}, "freq": 3600,
+  "signals": [
+    {"id": "PEUGEOT_WARM_UPS_AFTER_ERROR", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "unknown" }, "name": "Warm-ups after error reset"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0031"}, "freq": 3600,
+  "signals": [
+    {"id": "PEUGEOT_DIST_SINCE_DTC_CLEAR", "path": "Trips", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Distance since DTC clear"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0033"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_ABS_ATMOSPERIC_P", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "kilopascal" }, "name": "Absolute atmospheric pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0034"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_LAMBDA_1_RAT", "path": "Engine", "fmt": { "len": 16, "max": 1.99, "div": 32768, "unit": "scalar" }, "name": "Lambda 1 ratio"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0042"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_CTRL_MODULE_V", "path": "Battery", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "volts" }, "name": "Control module voltage", "suggestedMetric": "starterBatteryVoltage"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0046"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_AAT_7E0_V2", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Ambient temperature"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0052"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_ETHANOL_CONTENT_FUEL", "path": "Fuel", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Ethanol content of fuel"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "005C"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_EOT_V5", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "005E"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_FUEL_RATE", "path": "Fuel", "fmt": { "len": 16, "max": 3276.75, "mul": 500, "div": 10000, "unit": "liters" }, "name": "Fuel consumption rate"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "009D"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_TOTAL_FUEL_CONSUMPTION_RATE", "path": "Fuel", "fmt": { "len": 16, "max": 1310.7, "mul": 200, "div": 10000, "unit": "gramsPerSecond" }, "name": "Total fuel consumption rate"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0109"}, "freq": 1,
   "signals": [
     {"id": "PEUGEOT_BAROMETRIC_P", "path": "Engine", "fmt": { "len": 16, "max": 13107, "div": 5, "unit": "kilopascal" }, "name": "Barometric pressure", "suggestedMetric": "barometricPressure"}
@@ -3411,9 +3739,174 @@
   "signals": [
     {"id": "PEUGEOT_MDS_ACTIVE", "path": "Engine", "fmt": {"bix": 4, "len": 1, "max": 1, "unit": "offon" }, "name": "Multi-displacement system active"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1122"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_RADIATOR_FAN_SPD_RAW", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Radiator fan speed, raw count"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1123"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_AC_CLU_CMD", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Air conditioning clutch, commanded"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1124"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_ECM_BRAKE_PEDAL_POS", "path": "Control", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Brake pedal position circuit signal"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1127"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_LOW_OIL_P", "path": "Engine", "fmt": { "len": 1, "max": 1, "unit": "scalar" }, "name": "Low oil pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1130"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_IGN_RELAY_COMMAND", "path": "Engine", "fmt": {"bix": 2, "len": 1, "max": 1, "unit": "scalar" }, "name": "Ignition relay command"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1131"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_TEST_FUEL_PMP_RELAY", "path": "Fuel", "fmt": {"bix": 5, "len": 1, "max": 1, "unit": "scalar" }, "name": "Fuel pump relay test"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1141"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_IGN_1_V", "path": "Battery", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "Ignition 1 voltage"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1144"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_CABIN_AC_HIGH_SIDE_V", "path": "Engine", "fmt": { "len": 8, "max": 5.1, "div": 50, "unit": "volts" }, "name": "Cabin A/C high side sensor voltage"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1145"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_HEATED_OXYGEN_SENS", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "millivolts" }, "name": "Heated oxygen sensor"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "114B"}, "freq": 0.25,
   "signals": [
-    {"id": "PEUGEOT_ACCEL_PEDAL_POS_V2", "path": "Movement", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Accelerator pedal position"}
+    {"id": "PEUGEOT_ACCEL_PEDAL_POS_V2", "path": "Movement", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Accelerator pedal position"},
+    {"id": "PEUGEOT_EGR_V",              "path": "Engine",   "fmt": { "len": 8, "max": 5,              "div": 51, "unit": "volts"   }, "name": "Exhaust gas recirculation voltage"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "114D"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_GEN_ROTOR_EXCITATION", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Generator, rotor excitation"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1152"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_EGR_POS_SENS", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Exhaust gas recirculation position sensor"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1154"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_EOT_CALC", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Calculated engine oil temperature", "suggestedMetric": "engineOilTemperature"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1155"}, "freq": 30,
+  "signals": [
+    {"id": "PEUGEOT_FLI_SENS", "path": "Fuel", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Fuel level sensor"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1157"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_BRAKE_BOOSTER_SENS", "path": "Control", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Brake booster sensor"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "115C"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_EOP_2", "path": "Engine", "fmt": { "len": 8, "max": 131.39, "min": -21.6, "mul": 3, "div": 5, "add": -21.6, "nullmax": 131.39, "unit": "psi" }, "name": "Engine oil pressure 2", "description": "Reads 0 psi at the sensor's zero-pressure floor, raw 36; the 0.6 psi slope is not yet checked against a gauge."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "115F"}, "freq": 3600,
+  "signals": [
+    {"id": "PEUGEOT_CRANK_TIM_CNT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Crankshaft timing counter"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1161"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_AAT_V3", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Outside air temperature"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1170"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_EVAPORATIVE", "path": "Engine", "fmt": { "len": 8, "max": 100, "div": 2.55, "unit": "percent" }, "name": "Evaporative emissions purge"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1172"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_IDLE_AIR_CTRL_POS", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Idle air control position"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1192"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_DES_IDLE_SPD", "path": "Movement", "fmt": { "len": 8, "max": 3187.5, "mul": 12.5, "unit": "rpm" }, "name": "Desired idle speed"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1193"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_INJ_WIDTH_CYL_1_V2", "path": "Engine", "fmt": { "len": 16, "max": 1000, "div": 65.535, "unit": "milliseconds" }, "name": "Injector pulse width, cylinder 1"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "1194"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_FUEL_INJECTION_C2", "path": "Fuel", "fmt": { "len": 16, "max": 1000, "mul": 1000, "div": 65535, "unit": "milliseconds" }, "name": "Fuel injection, cylinder 2"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "1195"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_FUEL_INJECTION_C3", "path": "Fuel", "fmt": { "len": 16, "max": 1000, "mul": 1000, "div": 65535, "unit": "milliseconds" }, "name": "Fuel injection, cylinder 3"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "1196"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_FUEL_INJECTION_C4", "path": "Fuel", "fmt": { "len": 16, "max": 1000, "mul": 1000, "div": 65535, "unit": "milliseconds" }, "name": "Fuel injection, cylinder 4"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "119C"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_TRACTION_CTRL_IGN", "path": "Engine", "fmt": { "len": 8, "max": 90, "mul": 6, "div": 17, "unit": "degrees" }, "name": "Traction control, ignition delay"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "119D"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_BAROMETRIC_P_V8", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "kilopascal" }, "name": "Barometric pressure", "suggestedMetric": "barometricPressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "119E"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_AIR_FUEL_RAT_CMD", "path": "Engine", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "scalar" }, "name": "Air/fuel ratio, commanded"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "119F"}, "freq": 30,
+  "signals": [
+    {"id": "PEUGEOT_REMAINING_OIL_LIFE", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "percent" }, "name": "Remaining oil life"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "11A1"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_RUNTM", "path": "Clocks", "fmt": { "len": 16, "max": 65535, "unit": "seconds" }, "name": "Time since engine start"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "11A6"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_KNOCK_RETARD", "path": "Engine", "fmt": { "len": 8, "max": 56.1, "mul": 22, "div": 100, "unit": "degrees" }, "name": "Knock retard"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "11BB"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_EGR_MIN_POS", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Exhaust gas recirculation, minimum position"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "11C9"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_TGT_ENG_IDLE_RPM", "path": "Movement", "fmt": { "len": 8, "max": 2040, "mul": 8, "unit": "rpm" }, "name": "Target engine idle RPM"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1200"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_TOTAL_MISFIRE", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Total misfire"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1201"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_MIS_HISTORY_1", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire history, cylinder 1"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1202"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_MIS_HISTORY_2", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire history, cylinder 2"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1203"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_MIS_HISTORY_3", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire history, cylinder 3"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1204"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_MIS_HISTORY_4", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire history, cylinder 4"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1205"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_MISFIRES_C2_CUR", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Misfires, current, cylinder 2"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1206"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_MISFIRES_C1_CUR", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Misfires, current, cylinder 1"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1207"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_MISFIRES_C3_CUR", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Misfires, current, cylinder 3"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1208"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_MISFIRES_C4_CUR", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Misfires, current, cylinder 4"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1247"}, "freq": 0.25,
   "signals": [
@@ -3424,10 +3917,118 @@
     {"id": "PEUGEOT_CHG_AIR_T", "path": "Battery", "fmt": { "len": 8, "max": 376, "min": -83, "mul": 9, "div": 5, "add": -83, "unit": "fahrenheit" }, "name": "Charge air temperature"},
     {"id": "PEUGEOT_ECM_1250",  "path": "Engine",  "fmt": { "len": 8, "max": 255,                                             "unit": "scalar"     }, "name": "Engine computer value 1250, unidentified"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1251"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_BAROMETRIC_P_V6", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "kilopascal" }, "name": "Barometric pressure, alternate"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "125D"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_KNOCK_RETARD_ALT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "degrees" }, "name": "Knock retard, alternate"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "125E"}, "freq": 3600,
+  "signals": [
+    {"id": "PEUGEOT_KNOCK_SENS_ACTIVE", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Knock sensor active counter"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "12B1"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_THROTTLE_POS_RAW_CNT", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Throttle position, raw count"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "12BC"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_ACCEL_PEDAL_SIG_E", "path": "Movement", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Accelerator pedal signal e"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "12BD"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_ACCEL_PEDAL_SIG_D", "path": "Movement", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Accelerator pedal signal d"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "12C3"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_INJECTOR_DUTY_CYCLE_BANK_1", "path": "Engine", "fmt": { "len": 16, "max": 983.025, "mul": 150, "div": 10000, "unit": "milliseconds" }, "name": "Injector duty cycle bank 1"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "12C9"}, "freq": 5,
   "signals": [
     {"id": "PEUGEOT_LOW_SIDE_ECT", "path": "Engine", "fmt": { "len": 8, "max": 191, "min": -64, "add": -64, "unit": "celsius" }, "name": "Low side coolant temperature"},
     {"id": "PEUGEOT_ECM_12C9",     "path": "Engine", "fmt": { "len": 8, "max": 255,                         "unit": "scalar"  }, "name": "Engine computer value 12C9, unidentified"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "12D9"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_TOTAL_KNOCK_RETARD", "path": "Engine", "fmt": { "len": 8, "max": 114.75, "mul": 45, "div": 100, "unit": "degrees" }, "name": "Total knock retard"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "12DA"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_MAF_SENS_FREQUENCY", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "hertz" }, "name": "Mass air flow sensor, frequency"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "131F"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_ACCEL_PEDAL_POS_V3", "path": "Movement", "fmt": { "len": 16, "max": 1279, "mul": 5, "div": 256, "unit": "percent" }, "name": "Accelerator pedal position"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "132A"}, "freq": 30,
+  "signals": [
+    {"id": "PEUGEOT_FLI_L", "path": "Fuel", "fmt": { "len": 16, "max": 1010, "min": -4.42, "mul": 387, "div": 25000, "add": -4.42728, "unit": "liters" }, "name": "Fuel level, liters"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "135F"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_MIL_CAUSE", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "MIL cause"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "136B"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_STARTER_COMMAND", "path": "Engine", "fmt": { "len": 1, "max": 1, "unit": "scalar" }, "name": "Starter command"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "136C"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_FUEL_PMP_RELAY", "path": "Fuel", "fmt": { "len": 1, "max": 1, "unit": "scalar" }, "name": "Fuel pump relay"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "13AF"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_COOLING_FAN_MOTOR_CMD", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Cooling fan motor command"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "13B5"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_IDLING_TIME", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "seconds" }, "name": "Idling time"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "13C8"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_GEN_CMD_DUTY", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Generator, commanded duty"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1420"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_CAM_SPD_SENS", "path": "Movement", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Camshaft speed sensor, raw"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1421"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_TEST_CRANK", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "rpm" }, "name": "TEST crankshaft"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "146A"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_LAMBDA_1_HEATER_ON", "path": "Engine", "fmt": { "len": 1, "max": 1, "unit": "scalar" }, "name": "Lambda 1 heater on"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1470"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_OIL_P_V2", "path": "Engine", "fmt": { "len": 8, "max": 1020, "mul": 4, "unit": "kilopascal" }, "name": "Oil pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1478"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_ENG_CTRL_MODULE_V_5V_1", "path": "Battery", "fmt": { "len": 8, "max": 5.5, "mul": 0.021607843, "unit": "volts" }, "name": "Engine control module voltage 5V 1"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1479"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_ENG_CTRL_MODULE_V_5V_2", "path": "Battery", "fmt": { "len": 8, "max": 5.5, "mul": 0.021607843, "unit": "volts" }, "name": "Engine control module voltage 5V 2"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "147B"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_RADITOR_FAN_RELAY_3", "path": "Engine", "fmt": { "len": 1, "max": 1, "unit": "scalar" }, "name": "Radiator fan relay 3"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "147C"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_FUEL_CTRL_COMMAND_P", "path": "Fuel", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Fuel control command pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "147F"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_LAMBDA_1_HEATER", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Lambda 1 heater command"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "148D"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_IGN_RELAY_V", "path": "Battery", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "Ignition relay voltage"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "14B1"}, "freq": 5,
   "signals": [
@@ -3437,10 +4038,53 @@
   "signals": [
     {"id": "PEUGEOT_THROTTLE_INLET_AIR_T_RAW", "path": "Engine", "fmt": {"bix": 8, "len": 8, "max": 191, "min": -64, "add": -64, "unit": "celsius" }, "name": "Throttle inlet air temperature raw"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "150D"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_BRAKE_BOOSTER_P_V2", "path": "Control", "fmt": { "len": 8, "max": 10.32, "mul": 81, "div": 2000, "unit": "kilopascal" }, "name": "Brake booster pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1538"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_IAT_2", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Intake air temperature 2", "suggestedMetric": "intakeAirTemperature"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1540"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_TURBO_CMD_BLADE_POS", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Turbo, commanded blade position"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1543"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_TURBO_BLADE_POS", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Turbo blade position"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1564"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_AC_HIGH_SIDE_P_V3", "path": "Engine", "fmt": { "len": 8, "max": 515.1, "mul": 2.02, "unit": "psi" }, "name": "Air conditioning high side pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "157A"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_CYL_4_KNOCK", "path": "Engine", "fmt": {"bix": 4, "len": 1, "max": 1, "unit": "scalar" }, "name": "Cylinder 4 knock"},
+    {"id": "PEUGEOT_CYL_3_KNOCK", "path": "Engine", "fmt": {"bix": 5, "len": 1, "max": 1, "unit": "scalar" }, "name": "Cylinder 3 knock"},
+    {"id": "PEUGEOT_CYL_2_KNOCK", "path": "Engine", "fmt": {"bix": 6, "len": 1, "max": 1, "unit": "scalar" }, "name": "Cylinder 2 knock"},
+    {"id": "PEUGEOT_CYL_1_KNOCK", "path": "Engine", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "scalar" }, "name": "Cylinder 1 knock"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "15D4"}, "freq": 5,
   "signals": [
     {"id": "PEUGEOT_LOW_T_CHG_AIR_CLT", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "rpm"    }, "name": "Low temperature/charge air coolant pump speed"},
     {"id": "PEUGEOT_ECM_15D4",          "path": "Engine",  "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Engine computer value 15D4, unidentified"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "162F"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_BALANCE_RATE_CYL_1", "path": "Engine", "fmt": { "len": 16, "max": 511, "min": -512, "div": 64, "add": -512, "unit": "scalar" }, "name": "Balance rate, cylinder 1"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1630"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_BALANCE_RATE_CYL_2", "path": "Engine", "fmt": { "len": 16, "max": 511, "min": -512, "div": 64, "add": -512, "unit": "scalar" }, "name": "Balance rate, cylinder 2"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1631"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_BALANCE_RATE_CYL_3", "path": "Engine", "fmt": { "len": 16, "max": 511, "min": -512, "div": 64, "add": -512, "unit": "scalar" }, "name": "Balance rate, cylinder 3"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1632"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_BALANCE_RATE_CYL_4", "path": "Engine", "fmt": { "len": 16, "max": 511, "min": -512, "div": 64, "add": -512, "unit": "scalar" }, "name": "Balance rate, cylinder 4"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1737"}, "freq": 0.25,
   "signals": [
@@ -3482,9 +4126,78 @@
   "signals": [
     {"id": "PEUGEOT_INT_MANIFOLD_AIR_T", "path": "Engine", "fmt": { "len": 16, "max": 65495, "min": -40, "add": -40, "unit": "fahrenheit" }, "name": "Intake manifold air temperature", "suggestedMetric": "intakeAirTemperature"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1940"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_ATF_T_VAR_1_V4", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature, variant 1", "suggestedMetric": "transmissionFluidTemperature"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1942"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_VSS_HIGH_RES", "path": "Movement", "fmt": { "len": 16, "max": 279, "mul": 0.0042698, "unit": "kilometersPerHour" }, "name": "Vehicle speed, high resolution"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1991"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_TQ_CONV_CLU_SLIP_SPD", "path": "Movement", "fmt": { "len": 16, "max": 4095.875, "min": -4096, "div": 8, "sign": true, "unit": "rpm" }, "name": "Torque converter clutch slip speed"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1992"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_LAST_SHIFT_TIME", "path": "Engine", "fmt": { "len": 8, "max": 6.375, "div": 40, "unit": "seconds" }, "name": "Last shift time"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1993"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_1_2_SHIFT_TIME", "path": "Engine", "fmt": { "len": 8, "max": 6.375, "div": 40, "unit": "seconds" }, "name": "1-2 shift time"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1994"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_2_3_SHIFT_TIME", "path": "Engine", "fmt": { "len": 8, "max": 6.375, "div": 40, "unit": "seconds" }, "name": "2-3 shift time"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1995"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_3_4_SHIFT_TIME", "path": "Engine", "fmt": { "len": 8, "max": 6.375, "div": 40, "unit": "seconds" }, "name": "3-4 shift time"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1997"}, "freq": 1,
   "signals": [
-    {"id": "PEUGEOT_CMD_POWER", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Commanded power"}
+    {"id": "PEUGEOT_CMD_POWER",       "path": "Engine", "fmt": { "len": 8, "max": 100,   "mul": 20, "div": 51, "unit": "percent" }, "name": "Commanded power"},
+    {"id": "PEUGEOT_1_2_SHIFT_ERROR", "path": "Engine", "fmt": { "len": 8, "max": 6.375,            "div": 40, "unit": "seconds" }, "name": "1-2 shift error"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1998"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_2_3_SHIFT_ERROR", "path": "Engine", "fmt": { "len": 8, "max": 6.375, "div": 40, "unit": "seconds" }, "name": "2-3 shift error"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1999"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_3_4_SHIFT_ERROR", "path": "Engine", "fmt": { "len": 8, "max": 6.375, "div": 40, "unit": "seconds" }, "name": "3-4 shift error"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "199A"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_CURRENT_GEAR_7E0", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Current gear"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "199E"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_P_CTRL_SOLENOID_ACT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "milliamps" }, "name": "Pressure control solenoid current, actual"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "199F"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_P_CTRL_SOLENOID", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "milliamps" }, "name": "Pressure control solenoid current, reference"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "19DE"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_ENG_TQ_V2", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "newtonMeters" }, "name": "Engine torque"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1C1B"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_EOP_CALC", "path": "Engine", "fmt": { "len": 8, "max": 1020, "mul": 400, "div": 100, "unit": "kilopascal" }, "name": "Calculated engine oil pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1C38"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_14V_POWER_MODULE", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "14V power module set point"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1C39"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_14V_APM_ENABLE", "path": "Engine", "fmt": { "len": 8, "max": 1.99, "div": 128, "unit": "scalar" }, "name": "14V auxiliary power module enable command"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1C47"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_14V_POWER_MODULE_V", "path": "Engine", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "14V power module set point voltage"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1D89"}, "freq": 1,
   "signals": [
@@ -3494,9 +4207,691 @@
   "signals": [
     {"id": "PEUGEOT_WASTEGATE_POS_SENS", "path": "Engine", "fmt": { "len": 16, "max": 319.8107, "mul": 61, "div": 12500, "unit": "volts" }, "name": "Wastegate position sensor"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2000"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_BOOST_P_SENS", "path": "Engine", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Boost, pressure sensor"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2001"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_BOOST_INT_VACUUM", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "kilopascal" }, "name": "Boost, intake vacuum"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2006"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_IAT_2_7E0", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Intake air temperature 2"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2007"}, "freq": 30,
   "signals": [
-    {"id": "PEUGEOT_ODO_LAST_OVERSPEED", "path": "Movement", "fmt": { "len": 24, "max": 1677721, "div": 10, "unit": "kilometers" }, "name": "Odometer at last excess speed recognition"}
+    {"id": "PEUGEOT_ODO_LAST_OVERSPEED", "path": "Movement", "fmt": { "len": 24, "max": 1677721, "div": 10, "unit": "kilometers" }, "name": "Odometer at last excess speed recognition"},
+    {"id": "PEUGEOT_ABS_P_SENS_7E0",     "path": "Engine",   "fmt": { "len": 8,  "max": 5,       "div": 51, "unit": "volts"      }, "name": "Absolute pressure sensor"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "201B"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_CLU_PEDAL_SENS_V", "path": "Battery", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Clutch pedal sensor voltage"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "201C"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_CLU_PEDAL_DEPRESSED", "path": "Transmission", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Clutch pedal depressed"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "201E"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_CLU_PEDAL_RELEASE", "path": "Transmission", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Clutch pedal release threshold"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "201F"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_CLU_PEDAL_POS_V2", "path": "Transmission", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Clutch pedal position"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2020"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_MIL_STAT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "MIL status"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "203F"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_ENG_TQ_7E0", "path": "Engine", "fmt": { "len": 16, "max": 16383, "div": 4, "unit": "newtonMeters" }, "name": "Engine torque"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2041"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_TURBO_VLV_CMD", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Turbo valve, commanded"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2043"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_TURBO_BLADE_POS_SENS", "path": "Engine", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Turbo blade position sensor"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2056"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_ENG_CTRL_MODULE_V_5V_3", "path": "Battery", "fmt": { "len": 8, "max": 5.5, "mul": 0.021607843, "unit": "volts" }, "name": "Engine control module voltage 5V 3"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2057"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_ENG_CTRL_MODULE_V_5V_4", "path": "Battery", "fmt": { "len": 8, "max": 5.5, "mul": 0.021607843, "unit": "volts" }, "name": "Engine control module voltage 5V 4"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "205E"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_OVERSPEED_MAX", "path": "Movement", "fmt": { "len": 16, "max": 16383, "div": 4, "unit": "rpm" }, "name": "Overspeed max value"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "205F"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_OVERSPEED", "path": "Movement", "fmt": { "len": 16, "max": 16383, "div": 4, "unit": "rpm" }, "name": "Overspeed value"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2060"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_OVERSPEED_SPD", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Overspeed speed"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2061"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_OVERSPEED_ACCEL", "path": "Movement", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Overspeed accelerator pedal recorded"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2063"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_OVERSPEED_GEAR", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Overspeed gear recorded, raw count"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2064"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_OVERSPEED_MAF", "path": "Movement", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "gramsPerSecond" }, "name": "Overspeed, MAF recorded"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2065"}, "freq": 30,
+  "signals": [
+    {"id": "PEUGEOT_OVERSPEED_ODO", "path": "Movement", "fmt": { "len": 16, "max": 327675, "mul": 5, "unit": "kilometers" }, "name": "Overspeed odometer recorded"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2067"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_CRUISE_CTRL_STAT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Cruise control status"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2068"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_TOT_ENG_ECU_OP_TIME", "path": "Engine", "fmt": { "len": 32, "max": 1193046, "div": 3600, "unit": "unknown" }, "name": "Total engine ECU operating time"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2070"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_POWER_LIM_HISTORY", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Power limitation history"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2072"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_IAT_3", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Intake air temperature 3"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "207E"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_IGN_POWER_MODE_V2", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Ignition power mode"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "208A"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_BOOST_INT_P", "path": "Engine", "fmt": { "len": 16, "max": 2047, "div": 32, "unit": "kilopascal" }, "name": "Boost, intake pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "208B"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_TEST_BOOST_VACUUM", "path": "Engine", "fmt": { "len": 16, "max": 2047, "div": 32, "unit": "kilopascal" }, "name": "TEST boost vacuum, alternate"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20AB"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_FUEL_INJ_MODE", "path": "Fuel", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Fuel injection mode"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "20AC"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_FUEL_INJECTION_C1", "path": "Fuel", "fmt": { "len": 16, "max": 65.535, "mul": 10, "div": 10000, "unit": "milliseconds" }, "name": "Fuel injection, cylinder 1"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20AD"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_INJ_2_TIME", "path": "Engine", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "milliseconds" }, "name": "Injector 2 time"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20AE"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_INJ_3_TIME", "path": "Engine", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "milliseconds" }, "name": "Injector 3 time"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20AF"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_INJ_4_TIME", "path": "Engine", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "milliseconds" }, "name": "Injector 4 time"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20B4"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_INJ_1_INJ_ANG_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Injector 1 injection angle, raw count"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20B5"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_INJ_2_INJ_ANG_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Injector 2 injection angle, raw count"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20B6"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_INJ_3_INJ_ANG_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Injector 3 injection angle, raw count"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20B7"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_INJ_4_INJ_ANG_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Injector 4 injection angle, raw count"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20C7"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_GLOW_PLUG_1_CMD", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Glow plug 1, commanded"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20C8"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_GLOW_PLUG_2_CMD", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Glow plug 2, commanded"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20C9"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_GLOW_PLUG_3_CMD", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Glow plug 3, commanded"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20CA"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_GLOW_PLUG_4_CMD", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Glow plug 4, commanded"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20CF"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_GLOW_PLUG_TEST", "path": "Engine", "fmt": {"bix": 1, "len": 1, "max": 1, "unit": "scalar" }, "name": "Glow plug test passed"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20D0"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_IGN_INPUT_ON_OFF_V2", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Ignition input on/off/start"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20DB"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_THROTTLE_CMD_POS", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Throttle, commanded position"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20DC"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_THROTTLE_POS", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Throttle position"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20DD"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_THROTTLE_POS_SENS_V", "path": "Battery", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Throttle position sensor voltage"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20E2"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_WATER_FUEL_INDICATOR", "path": "Fuel", "fmt": {          "len": 1, "max": 1, "unit": "scalar" }, "name": "Water in fuel, indicator"},
+    {"id": "PEUGEOT_WATER_FUEL",           "path": "Fuel", "fmt": {"bix": 1, "len": 1, "max": 1, "unit": "scalar" }, "name": "Water in fuel"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "20E3"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_BP_ACT", "path": "Engine", "fmt": { "len": 16, "max": 655.35, "mul": 100, "div": 10000, "unit": "kilopascal" }, "name": "Boost pressure, actual", "suggestedMetric": "boostPressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20E6"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_SWIRL_FLAPS_CMD", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Swirl flaps, commanded"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20EC"}, "freq": 3600,
+  "signals": [
+    {"id": "PEUGEOT_P_REGULATOR_LEARNING", "path": "Engine", "fmt": { "len": 2, "max": 3, "unit": "scalar" }, "name": "Pressure regulator learning status"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20ED"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_FUEL_COMMAND_ON", "path": "Fuel", "fmt": { "len": 1, "max": 1, "unit": "scalar" }, "name": "Fuel command on heating relay"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20F1"}, "freq": 30,
+  "signals": [
+    {"id": "PEUGEOT_DPF_INHIBIT_DPF_T",        "path": "Trips",    "fmt": {           "len": 1, "max": 1, "unit": "scalar" }, "name": "Diesel particulate filter inhibit, DPF temperature out of range"},
+    {"id": "PEUGEOT_DPF_PROHIBITION_T",        "path": "Trips",    "fmt": {"bix": 1,  "len": 1, "max": 1, "unit": "scalar" }, "name": "Diesel particulate filter prohibition, temperature in front of the catalyst is out of range"},
+    {"id": "PEUGEOT_DPF_INHIBIT_MAX_TIME",     "path": "Engine",   "fmt": {"bix": 2,  "len": 1, "max": 1, "unit": "scalar" }, "name": "Diesel particulate filter inhibit, maximum time exceeded"},
+    {"id": "PEUGEOT_DPF_INHIBIT",              "path": "Engine",   "fmt": {"bix": 3,  "len": 1, "max": 1, "unit": "scalar" }, "name": "Diesel particulate filter inhibit, excessive idle time"},
+    {"id": "PEUGEOT_DPF_INHIBIT_TOO_HIGH_T",   "path": "Battery",  "fmt": {"bix": 4,  "len": 1, "max": 1, "unit": "scalar" }, "name": "Diesel particulate filter inhibit, too high temperature at the inlet to the turbocharger"},
+    {"id": "PEUGEOT_DPF_INHIBIT_LOW_FUEL",     "path": "Fuel",     "fmt": {"bix": 5,  "len": 1, "max": 1, "unit": "scalar" }, "name": "Diesel particulate filter inhibit, low fuel"},
+    {"id": "PEUGEOT_DPF_INHIBIT_TOO_LOW",      "path": "Movement", "fmt": {"bix": 6,  "len": 1, "max": 1, "unit": "scalar" }, "name": "Diesel particulate filter inhibit, too low vehicle speed or engine load"},
+    {"id": "PEUGEOT_DPF_INHIBIT_STORED",       "path": "Engine",   "fmt": {"bix": 7,  "len": 1, "max": 1, "unit": "scalar" }, "name": "Diesel particulate filter inhibit, stored dtcs"},
+    {"id": "PEUGEOT_DPF_INHIBIT_MAX_POST",     "path": "Engine",   "fmt": {"bix": 8,  "len": 1, "max": 1, "unit": "scalar" }, "name": "Diesel particulate filter inhibit, maximum post-injection time exceeded"},
+    {"id": "PEUGEOT_DPF_INHIBIT_MAX",          "path": "Engine",   "fmt": {"bix": 9,  "len": 1, "max": 1, "unit": "scalar" }, "name": "Diesel particulate filter inhibit, maximum steady time exceeded"},
+    {"id": "PEUGEOT_DPF_INHIBIT_RPM_OUT",      "path": "Movement", "fmt": {"bix": 10, "len": 1, "max": 1, "unit": "scalar" }, "name": "Diesel particulate filter inhibit, engine speed out of range"},
+    {"id": "PEUGEOT_DPF_INHIBIT_REGEN",        "path": "Engine",   "fmt": {"bix": 11, "len": 1, "max": 1, "unit": "scalar" }, "name": "Diesel particulate filter inhibit, regeneration already completed"},
+    {"id": "PEUGEOT_DPF_INHIBIT_INSUFFICIENT", "path": "Engine",   "fmt": {"bix": 12, "len": 1, "max": 1, "unit": "scalar" }, "name": "Diesel particulate filter inhibit, insufficient time since last regeneration attempt"},
+    {"id": "PEUGEOT_DPF_INHIBIT_FUEL_CUT_OFF", "path": "Fuel",     "fmt": {"bix": 13, "len": 1, "max": 1, "unit": "scalar" }, "name": "Diesel particulate filter inhibit, fuel cut-off when braking"},
+    {"id": "PEUGEOT_DPF_INHIBIT_FUEL_T",       "path": "Fuel",     "fmt": {"bix": 14, "len": 1, "max": 1, "unit": "scalar" }, "name": "Diesel particulate filter inhibit, fuel temperature too high"},
+    {"id": "PEUGEOT_DPF_INHIBIT_ENG",          "path": "Engine",   "fmt": {"bix": 15, "len": 1, "max": 1, "unit": "scalar" }, "name": "Diesel particulate filter inhibit, engine overheating"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20F2"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_DPF_REGEN_PROCESS", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Diesel particulate filter regeneration process"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20F3"}, "freq": 30,
+  "signals": [
+    {"id": "PEUGEOT_DPF_TIME_SINCE_REGEN", "path": "Engine", "fmt": { "len": 16, "max": 8738, "mul": 2, "div": 15, "unit": "minutes" }, "name": "Diesel particulate filter time since regeneration"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20F4"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_DPF_DP_RAW", "path": "Engine.DPF", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Particulate filter pressure sensor, raw"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20F5"}, "freq": 30,
+  "signals": [
+    {"id": "PEUGEOT_DPF_QTY_RAW", "path": "Engine.DPF", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Particulate filter calculated quantity, raw"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20F7"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_DPF_AVG_MILEAGE", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Diesel particulate filter average mileage between regenerations"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20F8"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_DPF_REGEN_T", "path": "Engine.DPF", "fmt": { "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Particulate filter inlet temperature for regeneration, estimated"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20F9"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_DPF_AVG_REGEN_DUR", "path": "Engine", "fmt": { "len": 8, "max": 2040, "mul": 8, "unit": "seconds" }, "name": "Diesel particulate filter average regeneration duration"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20FA"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_DPF_REGEN_V2", "path": "Engine.DPF", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "offon" }, "name": "Particulate filter regenerating"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20FD"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_LAMBDA_1_OXYGEN", "path": "Engine", "fmt": { "len": 16, "max": 21.69, "min": -12, "div": 1945, "add": -12, "unit": "percent" }, "name": "Lambda 1 oxygen concentration"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2301"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_HUMIDITY", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Humidity"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "232C"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_AIR_TEMP_AMBIENT_2", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Ambient air temperature 2"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2344"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_EOP_ABS", "path": "Engine", "fmt": { "len": 8, "max": 1020, "mul": 400, "div": 100, "unit": "kilopascal" }, "name": "Engine oil absolute pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2345"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_EOP_V2", "path": "Engine", "fmt": { "len": 8, "max": 1020, "mul": 400, "div": 100, "unit": "kilopascal" }, "name": "Engine oil pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2362"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_PMP_CMD_DUTY", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Pump, commanded duty"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2364"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_ACTIVE_GRILLE", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Active grille shutter position command"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2366"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_ACTIVE_GRILLE_SHUTTER_POS", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Active grille shutter position"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "239B"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_ACTIVE_GRILLE_COLD_T", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Active grille cold temperature mode"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "23A0"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_CYL_HEAD_T", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Cylinder head temperature"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2434"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_ECM_AXLE_TQ_DRIVER_REQ", "path": "Engine", "fmt": { "len": 16, "max": 43001, "min": -22534, "add": -22534, "unit": "newtonMeters" }, "name": "Axle torque driver requested"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2472"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_BAT_V_HIGH_RES", "path": "Battery", "fmt": { "len": 16, "max": 32.76, "div": 2000, "unit": "volts" }, "name": "Battery voltage, high resolution"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2475"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_BAT_CURRENT_V3", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "amps" }, "name": "Battery current"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2476"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_BAT_T_V4", "path": "Battery", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Battery temperature"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2477"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_BAT_ST_FUNCTION", "path": "Battery", "fmt": { "len": 8, "max": 12.75, "div": 20, "unit": "volts" }, "name": "Battery state of function"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2478"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_BAT_ST_HEALTH", "path": "Battery", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Battery state of health"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2479"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_BAT_ST_CHG_V2", "path": "Battery", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Battery state of charge"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "247A"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_HOOD_SWITCH", "path": "Doors", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Hood switch"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "248E"}, "freq": 15,
+  "signals": [
+    {"id": "PEUGEOT_TP_FL_V4", "path": "Tires", "fmt": { "len": 8, "max": 255, "unit": "psi" }, "name": "Left front tire pressure", "suggestedMetric": "frontLeftTirePressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "248F"}, "freq": 15,
+  "signals": [
+    {"id": "PEUGEOT_TP_FR_V4", "path": "Tires", "fmt": { "len": 8, "max": 255, "unit": "psi" }, "name": "Right front tire pressure", "suggestedMetric": "frontRightTirePressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2490"}, "freq": 15,
+  "signals": [
+    {"id": "PEUGEOT_TP_RR_V4", "path": "Tires", "fmt": { "len": 8, "max": 255, "unit": "psi" }, "name": "Right rear tire pressure", "suggestedMetric": "rearRightTirePressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2491"}, "freq": 15,
+  "signals": [
+    {"id": "PEUGEOT_TP_RL_V4", "path": "Tires", "fmt": { "len": 8, "max": 255, "unit": "psi" }, "name": "Left rear tire pressure", "suggestedMetric": "rearLeftTirePressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "27F1"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_VLV_CLOSING_COMMAND", "path": "Engine", "fmt": { "len": 1, "max": 1, "unit": "scalar" }, "name": "Valve closing command for piston cooling nozzles"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2810"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_THROTTLE_POS_CALC_V2", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Throttle position calculated"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "289C"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_ENGAGED_GEAR_V2", "path": "Transmission", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Engaged gear"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "289D"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_GEAR_SHIFT_SENS_ON", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Gear shift sensor on"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3035"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_DPF_DP_V_RAW", "path": "Engine.DPF", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Particulate filter pressure sensor voltage, raw first byte"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3039"}, "freq": 30,
+  "signals": [
+    {"id": "PEUGEOT_DPF_REGEN_DIST", "path": "Engine.DPF", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Distance since particulate filter regeneration"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "303A"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_EGT1", "path": "Engine", "fmt": { "len": 16, "max": 6513, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Exhaust gas temperature 1"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "303B"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_EGT2", "path": "Engine", "fmt": { "len": 16, "max": 6513, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Exhaust gas temperature 2"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3047"}, "freq": 3600,
+  "signals": [
+    {"id": "PEUGEOT_DPF_INTERRUPT_CNT", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Diesel particulate filter interrupt counter"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3070"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_GLOW_PLUG_1_RES", "path": "Engine", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "ohms" }, "name": "Glow plug 1 resistance"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3071"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_GLOW_PLUG_2_RES", "path": "Engine", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "ohms" }, "name": "Glow plug 2 resistance"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3072"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_GLOW_PLUG_3_RES", "path": "Engine", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "ohms" }, "name": "Glow plug 3 resistance"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3073"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_GLOW_PLUG_4_RES", "path": "Engine", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "ohms" }, "name": "Glow plug 4 resistance"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3088"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_BOOST_P_SENS_7E0", "path": "Engine", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Boost pressure sensor"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "308A"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_FUEL_CMD_P", "path": "Fuel", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "unknown" }, "name": "Fuel, commanded pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "309C"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_FUEL_P_SENS_V", "path": "Battery", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Fuel pressure sensor voltage"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "30A9"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_EGT3", "path": "Engine", "fmt": { "len": 16, "max": 6513, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Exhaust gas temperature 3"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "30AD"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_CHARGE_AIR_COOLER_T_SNS_1", "path": "Battery", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Charge air cooler temperature sensor 1"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "30AE"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_CHARGE_AIR_COOLER_T_SNS_2", "path": "Battery", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Charge air cooler temperature sensor 2"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "30BC"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_NOX_1_O2", "path": "Engine", "fmt": { "len": 16, "max": 21.69, "min": -12, "div": 1945, "add": -12, "unit": "percent" }, "name": "NOx 1 O2 concentration"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "30BD"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_NOX_1_HEATER_RES", "path": "Engine", "fmt": { "len": 16, "max": 167, "mul": 8, "div": 3125, "unit": "ohms" }, "name": "NOx 1 heater resistance"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "30BE"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_NOX_1_NOX", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "scalar" }, "name": "NOx 1 NOx concentration, parts per million"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "30BF"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_NOX_1_SUP_V_OK", "path": "Battery", "fmt": {"bix": 4, "len": 1, "max": 1, "unit": "scalar" }, "name": "NOx 1 supply voltage OK"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "30C1"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_NOX_2_O2", "path": "Engine", "fmt": { "len": 16, "max": 21.69, "min": -12, "div": 1945, "add": -12, "unit": "percent" }, "name": "NOx 2 O2 concentration"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "30C2"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_NOX_2_HEATER_RES", "path": "Engine", "fmt": { "len": 16, "max": 167, "mul": 8, "div": 3125, "unit": "ohms" }, "name": "NOx 2 heater resistance"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "30C3"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_NOX_2_NOX", "path": "Engine", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "scalar" }, "name": "NOx 2 NOx concentration, parts per million"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "30C4"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_NOX_2_SUP_V_OK", "path": "Battery", "fmt": {"bix": 4, "len": 1, "max": 1, "unit": "scalar" }, "name": "NOx 2 supply voltage OK"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "30D4"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_ADBLUE_P", "path": "Engine", "fmt": { "len": 8, "max": 920, "min": -100, "mul": 4, "add": -100, "unit": "kilopascal" }, "name": "Diesel exhaust fluid pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "30D5"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_ADBLUE_T", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Diesel exhaust fluid temperature"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "30D7"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_ADBLUE_LEVEL", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Diesel exhaust fluid level"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "30DA"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_ADBLUE_WARN_LEVEL", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Diesel exhaust fluid warning level"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3201"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_CURRENT_GEAR_VAR_3", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Current gear, variant 3"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "320C"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_FUEL_T_SENS", "path": "Fuel", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Fuel temperature sensor"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3210"}, "freq": 3600,
+  "signals": [
+    {"id": "PEUGEOT_OVERSPEED_CNT", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Overspeed counter"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "3218"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_FUEL_T_V2", "path": "Fuel", "fmt": { "len": 8, "max": 127.5, "mul": 50, "div": 100, "unit": "celsius" }, "name": "Fuel temperature"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "321F"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_OVERSPEED_RECORDED", "path": "Movement", "fmt": { "len": 1, "max": 1, "unit": "scalar" }, "name": "Overspeed recorded"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3220"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_OVERSPEED_TOT_TIME", "path": "Movement", "fmt": { "len": 16, "max": 655350, "mul": 10, "unit": "milliseconds" }, "name": "Overspeed total time"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3221"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_GLOW_PLUGS_CMD", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Glow plugs, commanded"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "323B"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_ACCEL_PEDAL_RELEASED_D", "path": "Movement", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Accelerator pedal. released d threshold"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "323C"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_ACCEL_PEDAL_RELEASED_E", "path": "Movement", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Accelerator pedal. released e threshold"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "323D"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_FUEL_P_REGULATOR_CMD_DUTY", "path": "Fuel", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Fuel pressure regulator, commanded duty"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "323E"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_FUEL_P_REGULATOR_CMD", "path": "Fuel", "fmt": { "len": 16, "max": 65535, "unit": "milliamps" }, "name": "Fuel pressure regulator, commanded, current"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3273"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_DPF_DIFF_P_V2", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "kilopascal" }, "name": "Diesel particulate filter differential pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3274"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_DPF_REGEN_STAT_V2", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Diesel particulate filter regeneration status"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3275"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_DPF_SOOT_FILLING", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "percent" }, "name": "Diesel particulate filter soot filling"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3276"}, "freq": 30,
+  "signals": [
+    {"id": "PEUGEOT_DPF_DIST_SINCE", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Diesel particulate filter distance since replace"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3277"}, "freq": 30,
+  "signals": [
+    {"id": "PEUGEOT_DPF_DIST_SINCE_REGEN", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Diesel particulate filter distance since regeneration"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "328A"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_BP_DES", "path": "Engine", "fmt": { "len": 16, "max": 655.35, "mul": 100, "div": 10000, "unit": "kilopascal" }, "name": "Boost pressure, desired"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3298"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_BOOST_P_V2", "path": "Engine", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "kilopascal" }, "name": "Boost pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "32A8"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_EGR_VLV_COMMAND", "path": "Engine", "fmt": { "len": 8, "max": 127, "min": -128, "sign": true, "unit": "percent" }, "name": "Exhaust gas recirculation valve command"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "32A9"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_THROTTLE_MOTOR_CMD", "path": "Engine", "fmt": { "len": 8, "max": 127, "min": -128, "sign": true, "unit": "percent" }, "name": "Throttle motor, commanded"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "32AC"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_CYL_1_P", "path": "Engine", "fmt": { "len": 8, "max": 2550, "mul": 10, "unit": "kilopascal" }, "name": "Cylinder 1 pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "32AD"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_CYL_2_P", "path": "Engine", "fmt": { "len": 8, "max": 2550, "mul": 10, "unit": "kilopascal" }, "name": "Cylinder 2 pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "32AE"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_CYL_3_P", "path": "Engine", "fmt": { "len": 8, "max": 2550, "mul": 10, "unit": "kilopascal" }, "name": "Cylinder 3 pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "32AF"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_CYL_4_P", "path": "Engine", "fmt": { "len": 8, "max": 2550, "mul": 10, "unit": "kilopascal" }, "name": "Cylinder 4 pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "32B2"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_CYL_1_CORR", "path": "Engine", "fmt": { "len": 8, "max": 12.7, "min": -12.8, "div": 10, "sign": true, "unit": "unknown" }, "name": "Cylinder 1 correction"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "32B3"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_CYL_2_CORR", "path": "Engine", "fmt": { "len": 8, "max": 12.7, "min": -12.8, "div": 10, "sign": true, "unit": "unknown" }, "name": "Cylinder 2 correction"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "32B4"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_CYL_3_CORR", "path": "Engine", "fmt": { "len": 8, "max": 12.7, "min": -12.8, "div": 10, "sign": true, "unit": "unknown" }, "name": "Cylinder 3 correction"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "32B5"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_CYL_4_CORR", "path": "Engine", "fmt": { "len": 8, "max": 12.7, "min": -12.8, "div": 10, "sign": true, "unit": "unknown" }, "name": "Cylinder 4 correction"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3318"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_EOP_CTRL_SOLENOID_VALVE_CMD", "path": "Engine", "fmt": { "len": 1, "max": 1, "unit": "offon" }, "name": "Engine oil pressure control solenoid valve command"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3348"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_ADBLUE_AVG_CONS", "path": "Engine", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "scalar" }, "name": "Diesel exhaust fluid average consumption"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3352"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_ADBLUE_P_SENS_V", "path": "Battery", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Diesel exhaust fluid pressure sensor voltage"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "336A"}, "freq": 30,
+  "signals": [
+    {"id": "PEUGEOT_DPF_SOOT_RAW", "path": "Engine.DPF", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Particulate filter soot load, raw"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3371"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_SOOT_SENS", "path": "Engine", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "scalar" }, "name": "Soot sensor, µa"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3372"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_SOOT_SENS_T", "path": "Engine", "fmt": { "len": 16, "max": 6513, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Soot sensor, temperature"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3375"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_SOOT_SENS_INITIAL_T", "path": "Engine", "fmt": { "len": 16, "max": 6513, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Soot sensor initial temperature"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "33B5"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_ADBLUE_CAT", "path": "Engine", "fmt": { "len": 8, "max": 127, "min": -128, "sign": true, "unit": "percent" }, "name": "Diesel exhaust fluid catalyst efficiency"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "33B6"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_ADBLUE_CALC_CAT", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Diesel exhaust fluid calculated catalyst efficiency"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "33B7"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_ADBLUE_CAT_LOAD", "path": "Engine", "fmt": { "len": 8, "max": 20.4, "mul": 2, "div": 25, "unit": "gravity" }, "name": "Diesel exhaust fluid catalyst load"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "33B8"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_ADBLUE_CMD_CAT_LOAD", "path": "Engine", "fmt": { "len": 8, "max": 20.4, "mul": 2, "div": 25, "unit": "gravity" }, "name": "Diesel exhaust fluid, commanded catalyst load"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "341D"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_ADBLUE_RELAY_CMD", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Diesel exhaust fluid relay, commanded"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "341E"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_ADBLUE_PMP_COMMAND", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Diesel exhaust fluid pump command"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "341F"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_ADBLUE_CMD_P", "path": "Engine", "fmt": { "len": 8, "max": 920, "min": -100, "mul": 4, "add": -100, "unit": "kilopascal" }, "name": "Diesel exhaust fluid, commanded pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3420"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_ADBLUE_SUP_V", "path": "Battery", "fmt": { "len": 1, "max": 1, "unit": "scalar" }, "name": "Diesel exhaust fluid supply voltage abnormal"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3422"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_ADBLUE_PMP_SPD_RAW", "path": "Movement", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Diesel exhaust fluid pump speed, raw count"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3424"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_ADBLUE_TANK_HEATER_ON", "path": "Engine", "fmt": {          "len": 1, "max": 1, "unit": "scalar" }, "name": "Diesel exhaust fluid tank heater on"},
+    {"id": "PEUGEOT_ADBLUE_LINE_HEATER_ON", "path": "Engine", "fmt": {"bix": 1, "len": 1, "max": 1, "unit": "scalar" }, "name": "Diesel exhaust fluid line heater on"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3426"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_ADBLUE_TANK_HEATER", "path": "Engine", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "amps" }, "name": "Diesel exhaust fluid tank heater current"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3428"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_ADBLUE_HEATER_LINE", "path": "Engine", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "amps" }, "name": "Diesel exhaust fluid heater line current"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3429"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_ADBLUE_TANK_STAT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Diesel exhaust fluid tank status frozen"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "342B"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_ADBLUE_INJ_COMMAND", "path": "Engine", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "milliseconds" }, "name": "Diesel exhaust fluid injector command"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "342D"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_ADBLUE_PMP_SPD", "path": "Movement", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Diesel exhaust fluid pump speed required, raw count"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "342F"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_ADBLUE_REMAINING", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Diesel exhaust fluid remaining mileage"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3430"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_ADBLUE_LEVEL_SENS_V", "path": "Battery", "fmt": { "len": 8, "max": 5, "div": 51, "unit": "volts" }, "name": "Diesel exhaust fluid level sensor voltage"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3638"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_SOOT_SENS_REGEN", "path": "Engine", "fmt": { "len": 1, "max": 1, "unit": "scalar" }, "name": "Soot sensor, regeneration"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "36A7"}, "freq": 30,
+  "signals": [
+    {"id": "PEUGEOT_AIRFILT_LIFE", "path": "Engine", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Air filter life remaining"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3800"}, "freq": 1,
   "signals": [
@@ -3525,6 +4920,14 @@
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3807"}, "freq": 30,
   "signals": [
     {"id": "PEUGEOT_DIST_SINCE_DPF_REGEN", "path": "Trips", "fmt": { "len": 24, "max": 1677721.5, "div": 10, "unit": "kilometers" }, "name": "Distance since last DPF regeneration"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "3812"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_COOLING_FAN_CMD", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Cooling fan command"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "4DC0"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_EO_LIFE_REMAINING", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Engine oil life remaining"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "507B"}, "freq": 1,
   "signals": [
@@ -3626,6 +5029,10 @@
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "81F9"}, "freq": 5,
   "signals": [
     {"id": "PEUGEOT_EGT_1_DOC_IN_81F9", "path": "Emissions", "fmt": {"bix": 16, "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "celsius" }, "name": "Exhaust gas temperature 1, oxidation catalyst inlet"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "905C"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_HOOD_POS", "path": "Doors", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Hood position"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "9110"}, "freq": 5,
   "signals": [
@@ -3777,6 +5184,10 @@
   "signals": [
     {"id": "PEUGEOT_DPF_DIST_REGEN", "path": "Engine", "fmt": {"bix": 8, "len": 16, "max": 4095, "div": 16, "unit": "miles" }, "name": "Distance since last regeneration"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "F432"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_FUEL_TANK_P", "path": "Fuel", "fmt": { "len": 16, "max": 1.96, "div": 33333.3333333333, "unit": "psi" }, "name": "Fuel tank pressure"}
+  ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"21": "0A"}, "freq": 5,
   "signals": [
     {"id": "PEUGEOT_TRANS_T_VAR_2_7E1", "path": "Transmission", "fmt": {"bix": 128, "len": 8, "max": 401, "min": -58, "mul": 9, "div": 5, "add": -58, "unit": "fahrenheit" }, "name": "Transmission temperature, variant 2"},
@@ -3830,6 +5241,14 @@
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "08DF"}, "freq": 5,
   "signals": [
     {"id": "PEUGEOT_ATF_T_08DF", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "1940"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_ATF_T_VAR_3_V2", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature, variant 3"}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "280D"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_ATF_T_7E1_V4", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "3C22"}, "freq": 0.25,
   "signals": [
@@ -3902,6 +5321,74 @@
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "8102"}, "freq": 5,
   "signals": [
     {"id": "PEUGEOT_ATF_T_8102", "path": "Transmission", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
+  ]},
+{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "1124"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_BRAKE_PEDAL_POS_V2", "path": "Control", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Brake pedal position circuit signal"}
+  ]},
+{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "1141"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_IGN_V_V2", "path": "Engine", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "Ignition voltage"}
+  ]},
+{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "1940"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_ATF_T_V4", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
+  ]},
+{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "1941"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_TRANS_ISS", "path": "Transmission", "fmt": { "len": 16, "max": 8191, "min": -8192, "div": 4, "sign": true, "unit": "rpm" }, "name": "Transmission input shaft speed, 2"}
+  ]},
+{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "1942"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_OUTPUT_SHFT_SPD_V2", "path": "Movement", "fmt": { "len": 8, "max": 63.75, "div": 4, "unit": "rpm" }, "name": "Output shaft speed"}
+  ]},
+{ "hdr": "7E2", "rax": "7EA", "fcm1": true, "dbg": true, "cmd": {"22": "1991"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_TC_SLIP_VSS", "path": "Movement", "fmt": { "len": 16, "max": 4095.875, "min": -4096, "mul": 1250, "div": 10000, "sign": true, "unit": "rpm" }, "name": "Torque converter clutch slip speed"}
+  ]},
+{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "199A"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_CURRENT_GEAR_VAR_2", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Current gear, variant 2"}
+  ]},
+{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "19A1"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_GEAR_RAT_V2", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Gear ratio"}
+  ]},
+{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "19D4"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_CLU_SLIP_C3_RING", "path": "Transmission", "fmt": { "len": 16, "max": 8191, "min": -8192, "div": 4, "sign": true, "unit": "rpm" }, "name": "Clutch slip, AT C3, ring"}
+  ]},
+{ "hdr": "7E2", "rax": "7EA", "fcm1": true, "dbg": true, "cmd": {"22": "1B30"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_CURRENT_GEAR_V2", "path": "Transmission", "fmt": { "len": 8, "max": 252, "min": -3, "add": -3, "unit": "scalar" }, "name": "Current gear", "suggestedMetric": "gear"}
+  ]},
+{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "242C"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_BRAKE_TQ_V2", "path": "Control", "fmt": { "len": 16, "max": 8191, "min": -8192, "div": 4, "sign": true, "unit": "newtonMeters" }, "name": "Brake torque"}
+  ]},
+{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "2434"}, "freq": 0.25,
+  "signals": [
+    {"id": "PEUGEOT_AXLE_TQ_DRIVER_REQ_V2", "path": "Engine", "fmt": { "len": 16, "max": 43001, "min": -22534, "add": -22534, "unit": "newtonMeters" }, "name": "Axle torque driver requested"}
+  ]},
+{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "280D"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_ATF_T_VAR_6", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature, variant 6", "suggestedMetric": "transmissionFluidTemperature"}
+  ]},
+{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "2851"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_CLU_SLIP_C1_RING", "path": "Transmission", "fmt": { "len": 16, "max": 8191, "min": -8192, "div": 4, "sign": true, "unit": "rpm" }, "name": "Clutch slip, AT C1, ring"}
+  ]},
+{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"22": "2862"}, "freq": 1,
+  "signals": [
+    {"id": "PEUGEOT_TRANS_P", "path": "Transmission", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "scalar" }, "name": "Transmission pressure"}
+  ]},
+{ "hdr": "7E2", "rax": "7EA", "fcm1": true, "dbg": true, "cmd": {"22": "295A"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_TF_T_FLTED", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature, filtered", "suggestedMetric": "transmissionFluidTemperature"}
+  ]},
+{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "1940"}, "freq": 5,
+  "signals": [
+    {"id": "PEUGEOT_ATF_T_VAR_5", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature, variant 5"}
   ]},
 { "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"21": "18"}, "freq": 1,
   "signals": [
