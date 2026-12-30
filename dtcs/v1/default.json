@@ -1,0 +1,20 @@
+{
+  "groups": [
+    {"id": "particleFilterOrConverter", "name": "Particle filter and catalytic converter", "path": "Engine.Catalyst", "description": "This code has two meanings. On some diesel cars, it means the particle filter is overloaded. The filter collects soot from the exhaust and the car regularly burns it off. If a warning light or message says the filter is clogging, follow the owner's manual. If the warning stays on, the level of the diesel additive can be low. On gasoline cars, it means the catalytic converter isn't cleaning the exhaust as well as it should. Have the cause found and fixed."}
+  ],
+  "codes": [
+    {"code": "P0409", "name": "Exhaust gas recirculation valve sticking", "group": "exhaustGasRecirculation"},
+    {"code": "P0420", "name": "Particle filter overloaded or low converter efficiency", "group": "particleFilterOrConverter"},
+    {"code": "P0487", "name": "Exhaust gas recirculation throttle open too far", "group": "exhaustGasRecirculation"},
+    {"code": "P0489", "name": "Exhaust gas recirculation valve open too far", "group": "exhaustGasRecirculation"},
+    {"code": "P0490", "name": "Exhaust gas recirculation valve closed too far", "group": "exhaustGasRecirculation"},
+    {"code": "P2121", "name": "Throttle position reading unexpected", "group": "throttlePedalSensor"},
+    {"code": "P2122", "name": "Throttle or pedal sensor signal too low", "group": "throttlePedalSensor"},
+    {"code": "P2123", "name": "Throttle or pedal sensor signal too high", "group": "throttlePedalSensor"},
+    {"code": "P2125", "name": "Throttle lower stop position changed", "group": "throttleControl"},
+    {"code": "P2126", "name": "Throttle upper stop position changed", "group": "throttleControl"},
+    {"code": "P2127", "name": "Throttle or pedal sensor signal too low", "group": "throttlePedalSensor"},
+    {"code": "P2128", "name": "Throttle or pedal sensor signal too high", "group": "throttlePedalSensor"},
+    {"code": "P2173", "name": "Throttle open too far", "group": "throttleControl"}
+  ]
+}
